@@ -116,7 +116,7 @@ test("source: the listing and city pages serialise their JSON-LD with the helper
 // on purpose, so a data-bearing block cannot slip in unreviewed.
 const STATIC_REPO_CONTENT = new Set([
   "app/about/page.tsx", "app/blog/page.tsx", "app/blog/[slug]/page.tsx", "app/free-real-estate-templates/page.tsx",
-  "app/HomeClient.tsx", "app/homes/page.tsx", "components/SeoLandingPage.tsx",
+  "app/HomeClient.tsx", "app/homes/page.tsx", "components/SeoLandingPage.tsx", "app/pricing/page.tsx", "app/demo/layout.tsx",
 ]);
 const DATA_BEARING = new Set([LISTING, CITY]);
 

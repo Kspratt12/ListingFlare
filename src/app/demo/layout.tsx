@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { serializeJsonLd } from "@/lib/jsonLd";
 
 // The demo page is a client component, so its metadata lives in this layout.
 // Without it, /demo inherited the homepage title and description.
@@ -27,6 +28,20 @@ export const metadata: Metadata = {
   },
 };
 
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.listingflare.com" },
+    { "@type": "ListItem", position: 2, name: "Live Demo", item: "https://www.listingflare.com/demo" },
+  ],
+};
+
 export default function DemoLayout({ children }: { children: React.ReactNode }) {
-  return children;
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumbJsonLd) }} />
+      {children}
+    </>
+  );
 }

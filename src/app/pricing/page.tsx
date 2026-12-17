@@ -12,6 +12,7 @@ import {
   Zap,
 } from "lucide-react";
 import RoiCalculator from "@/components/RoiCalculator";
+import { serializeJsonLd } from "@/lib/jsonLd";
 
 export const metadata: Metadata = {
   title: "Pricing: $150/Month, Unlimited Listing Sites",
@@ -138,9 +139,19 @@ const featureGroups = [
   },
 ];
 
+const breadcrumbJsonLd = {
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  itemListElement: [
+    { "@type": "ListItem", position: 1, name: "Home", item: "https://www.listingflare.com" },
+    { "@type": "ListItem", position: 2, name: "Pricing", item: "https://www.listingflare.com/pricing" },
+  ],
+};
+
 export default function PricingPage() {
   return (
     <div className="min-h-screen bg-white">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: serializeJsonLd(breadcrumbJsonLd) }} />
       {/* Nav */}
       <nav className="border-b border-gray-100 px-6 py-4">
         <div className="mx-auto flex max-w-4xl items-center justify-between">
