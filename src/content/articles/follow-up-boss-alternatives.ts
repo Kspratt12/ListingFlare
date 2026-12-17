@@ -2,7 +2,7 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "follow-up-boss-alternatives",
-  title: "9 Best Follow Up Boss Alternatives in 2026 (Compared)",
+  title: "9 Best Follow Up Boss Alternatives in 2027 (Compared)",
   description:
     "Looking for a Follow Up Boss alternative? Compare 9 real estate CRMs, including Lofty, Sierra Interactive and kvCORE, on features and who each one fits.",
   date: "2026-03-28",
@@ -29,7 +29,7 @@ export const article: BlogPost = {
 
 <p>Maybe you are a solo agent paying $69 per month for features designed for 20-person teams. Maybe you are on a team where the FUB bill has crept past $800 per month and leadership is asking if there is something better. Or maybe you have realized that your CRM handles lead management just fine - but does absolutely nothing to help you market your actual listings.</p>
 
-<p>Whatever brought you here, this guide covers the nine best Follow Up Boss alternatives in 2026, compares them honestly on pricing and features, and addresses the one massive gap that FUB and every other CRM on this list leaves wide open.</p>
+<p>Whatever brought you here, this guide covers the nine best Follow Up Boss alternatives in 2027, compares them honestly on pricing and features, and addresses the one massive gap that FUB and every other CRM on this list leaves wide open.</p>
 
 <h2>Why Agents Are Looking for Follow Up Boss Alternatives</h2>
 
@@ -81,7 +81,7 @@ export const article: BlogPost = {
 
 <h3>AI Capabilities</h3>
 
-<p>AI in real estate CRMs has moved from novelty to necessity in 2026. Look for AI that actually saves you time - smart lead scoring, AI-drafted email responses, conversation summaries, and predictive analytics. Not just an AI label slapped on basic automation. For more on AI tools for agents, see our <a href="/blog/best-ai-tools-real-estate-marketing">guide to the best AI tools for real estate marketing</a>.</p>
+<p>AI in real estate CRMs has moved from novelty to necessity in 2027. Look for AI that actually saves you time - smart lead scoring, AI-drafted email responses, conversation summaries, and predictive analytics. Not just an AI label slapped on basic automation. For more on AI tools for agents, see our <a href="/blog/best-ai-tools-real-estate-marketing">guide to the best AI tools for real estate marketing</a>.</p>
 
 <h3>Listing Marketing Tools</h3>
 
@@ -311,7 +311,7 @@ export const article: BlogPost = {
 
 <p><strong>Price:</strong> Starting at $129/month</p>
 
-<p>Top Producer has been around since the 1980s - it is one of the original real estate CRMs. The platform has modernized significantly, and its standout feature in 2026 is MLS Connect. This integration automatically pulls your listing data, transaction history, and client relationships from the MLS into your CRM. No manual entry. No importing spreadsheets. Your MLS activity feeds directly into your contact database.</p>
+<p>Top Producer has been around since the 1980s - it is one of the original real estate CRMs. The platform has modernized significantly, and its standout feature in 2027 is MLS Connect. This integration automatically pulls your listing data, transaction history, and client relationships from the MLS into your CRM. No manual entry. No importing spreadsheets. Your MLS activity feeds directly into your contact database.</p>
 
 <p>The CRM itself covers the fundamentals - contact management, drip campaigns, task management, and a pipeline view for your deals. It also includes Social Connect for automated social media posting based on your listings and market data.</p>
 
@@ -520,7 +520,7 @@ export const article: BlogPost = {
 
 <p>Every listing you have gets a dedicated property website with an AI-powered chatbot that engages buyers in real time, answers their questions about the home, captures their contact information, and sends AI email replies to new leads, with an optional approval step. The leads flow to your dashboard with full conversation transcripts so you know exactly what the buyer cares about before you ever pick up the phone.</p>
 
-<p>The ideal tech stack for a listing agent in 2026 is not one tool. It is two: a CRM for lead management (FUB, Lofty, Wise Agent, whatever fits your budget and team size) plus ListingFlare for listing-specific lead capture. One manages leads. The other creates them. <a href="/demo">See it in action here</a>.</p>
+<p>The ideal tech stack for a listing agent in 2027 is not one tool. It is two: a CRM for lead management (FUB, Lofty, Wise Agent, whatever fits your budget and team size) plus ListingFlare for listing-specific lead capture. One manages leads. The other creates them. <a href="/demo">See it in action here</a>.</p>
 
 <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=450&fit=crop&q=80" alt="Modern home exterior with for sale sign representing the listing marketing gap that CRMs leave open" loading="lazy" width="800" height="450" />
 
@@ -593,7 +593,7 @@ export const article: BlogPost = {
 
 <h2>Frequently Asked Questions</h2>
 
-<h3>Is Follow Up Boss worth the price in 2026?</h3>
+<h3>Is Follow Up Boss worth the price in 2027?</h3>
 <p>For teams that rely on lead routing and integrations with multiple lead sources, FUB delivers strong value. The $69/user/month starting price is justified if you are actively using the action plans, smart lists, and lead distribution features. For solo agents who only need basic contact management and follow-up, cheaper alternatives like Wise Agent or LionDesk offer enough CRM functionality at a fraction of the cost.</p>
 
 <h3>What is the cheapest Follow Up Boss alternative?</h3>

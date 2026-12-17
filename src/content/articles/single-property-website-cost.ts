@@ -2,9 +2,9 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "single-property-website-cost",
-  title: "How Much Does a Single Property Website Cost? (2026)",
+  title: "How Much Does a Single Property Website Cost? (2027)",
   description:
-    "What a single property website costs in 2026: per-listing builders, unlimited plans, DIY and agent platforms, and how to work out your real cost per listing.",
+    "What a single property website costs in 2027: per-listing builders, unlimited plans, DIY and agent platforms, and how to work out your real cost per listing.",
   date: "2026-10-25",
   author: "ListingFlare Team",
   category: "Single Property Websites",

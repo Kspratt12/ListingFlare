@@ -24,7 +24,7 @@ export const article: BlogPost = {
   content: `
 <p>Listings are the lifeblood of every real estate business. The agent who controls the inventory controls the market. Yet most agents spend the majority of their time chasing buyers while a small percentage of top producers quietly dominate the listing side of the business year after year. What do those agents know that the rest do not? It comes down to three things: a reliable prospecting system, a listing presentation that inspires confidence, and a marketing plan so compelling that sellers feel they would be making a mistake to hire anyone else.</p>
 
-<p>If you have been wondering <strong>how to win more listings</strong> in today's market, this is your playbook. We will walk through every stage of the process, from finding listing opportunities to delivering a presentation that wins the appointment, and then following up in a way that seals the deal. Whether you are a newer agent trying to break into listings or a seasoned producer looking to sharpen your edge, the strategies below are working right now in 2026.</p>
+<p>If you have been wondering <strong>how to win more listings</strong> in today's market, this is your playbook. We will walk through every stage of the process, from finding listing opportunities to delivering a presentation that wins the appointment, and then following up in a way that seals the deal. Whether you are a newer agent trying to break into listings or a seasoned producer looking to sharpen your edge, the strategies below are working right now in 2027.</p>
 
 <h2>Before the Appointment: Prospecting for Listings</h2>
 
@@ -90,7 +90,7 @@ export const article: BlogPost = {
 
 <h3>Demonstrate Your Tech Stack</h3>
 
-<p>In 2026, sellers expect their agent to use modern tools. This is where you differentiate yourself. Show them examples of the technology you use: professional virtual tours, AI-powered pricing tools, social media scheduling platforms, and most importantly, dedicated property websites.</p>
+<p>In 2027, sellers expect their agent to use modern tools. This is where you differentiate yourself. Show them examples of the technology you use: professional virtual tours, AI-powered pricing tools, social media scheduling platforms, and most importantly, dedicated property websites.</p>
 
 <p>Pull up a live example of a single-property website you have created for a past listing. Show them how the page highlights the home with full-screen photography, detailed descriptions, a floor plan, and neighborhood information, all on a distraction-free page without competing listings pulling the buyer's attention away. Then show them the AI chatbot that sits on the page, answering buyer questions 24/7 and capturing lead information even when you are asleep.</p>
 
@@ -142,7 +142,7 @@ export const article: BlogPost = {
 
 <h3>Virtual Tour</h3>
 
-<p>In 2026, out-of-area buyers are a significant portion of the market, especially in relocation-heavy areas. A 3D virtual tour or high-quality video walkthrough ensures your listing reaches buyers who cannot visit in person. Embed the tour on the property website and share it across social channels to maximize exposure.</p>
+<p>In 2027, out-of-area buyers are a significant portion of the market, especially in relocation-heavy areas. A 3D virtual tour or high-quality video walkthrough ensures your listing reaches buyers who cannot visit in person. Embed the tour on the property website and share it across social channels to maximize exposure.</p>
 
 <h2>Differentiators That Close the Deal</h2>
 

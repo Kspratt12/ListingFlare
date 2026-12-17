@@ -24,7 +24,7 @@ export const article: BlogPost = {
   content: `
 <p>You put in the work to get the listing. You prepped the home, scheduled the date, and posted it on the MLS. But when open house day comes, you hear crickets. A couple of nosy neighbors wander through. One semi-interested buyer grabs a flyer and disappears. Sound familiar?</p>
 
-<p>The truth is, a forgettable open house is a wasted opportunity. Open houses are just one part of a broader <a href="/blog/how-to-market-a-real-estate-listing">listing marketing plan</a>, but they are one of the most powerful. A <strong>creative open house</strong>, one that feels like an event, not an obligation, can flood your pipeline with qualified leads, generate neighborhood buzz, and even spark a bidding war. Below are <strong>15 open house ideas for realtors</strong> that actually work in 2026. Pick a few, mix and match, and watch the difference.</p>
+<p>The truth is, a forgettable open house is a wasted opportunity. Open houses are just one part of a broader <a href="/blog/how-to-market-a-real-estate-listing">listing marketing plan</a>, but they are one of the most powerful. A <strong>creative open house</strong>, one that feels like an event, not an obligation, can flood your pipeline with qualified leads, generate neighborhood buzz, and even spark a bidding war. Below are <strong>15 open house ideas for realtors</strong> that actually work in 2027. Pick a few, mix and match, and watch the difference.</p>
 
 <h2>1. Host a Themed Open House</h2>
 
@@ -148,7 +148,7 @@ export const article: BlogPost = {
 <h3>How do I get more people to come to my open house?</h3>
 <p>Promote it everywhere: MLS, social media, neighborhood door hangers, email blasts to your database, and agent-to-agent networking. Give people a reason to show up beyond just seeing the house by adding a theme, refreshments, or a giveaway. Inviting neighbors within a half-mile radius is one of the most effective (and overlooked) strategies because they often know someone who wants to move to the area.</p>
 
-<h3>Are virtual open houses still effective in 2026?</h3>
+<h3>Are virtual open houses still effective in 2027?</h3>
 <p>Absolutely. Virtual open houses via Zoom or FaceTime are especially valuable for relocation buyers, out-of-state investors, and anyone with scheduling conflicts. They don't replace in-person events, but they extend your reach significantly. Record the virtual tour and share the replay with your entire lead list to get even more mileage from a single event.</p>
 
 <h3>What should I include in an open house sign-in form?</h3>

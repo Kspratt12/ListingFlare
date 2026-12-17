@@ -2,9 +2,9 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "best-real-estate-chatbots",
-  title: "Best Real Estate Chatbots (2026): What to Use, What to Skip",
+  title: "Best Real Estate Chatbots (2027): What to Use, What to Skip",
   description:
-    "A practical guide to real estate chatbots in 2026: the three types, seven questions to ask any vendor, common mistakes and how to set one up accurately.",
+    "A practical guide to real estate chatbots in 2027: the three types, seven questions to ask any vendor, common mistakes and how to set one up accurately.",
   date: "2026-10-25",
   author: "ListingFlare Team",
   category: "Lead Generation",

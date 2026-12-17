@@ -2,9 +2,9 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "lofty-alternatives-solo-listing-agents",
-  title: "Lofty Alternatives for Solo Listing Agents (2026)",
+  title: "Lofty Alternatives for Solo Listing Agents (2027)",
   description:
-    "Looking for a cheaper Lofty alternative? Compare five options for solo listing agents in 2026, reported costs, and when Lofty is still the right call.",
+    "Looking for a cheaper Lofty alternative? Compare five options for solo listing agents in 2027, reported costs, and when Lofty is still the right call.",
   date: "2026-10-26",
   author: "ListingFlare Team",
   category: "Agent Growth",

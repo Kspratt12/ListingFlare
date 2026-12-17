@@ -21,7 +21,7 @@ export const article: BlogPost = {
   content: `
 <p>Getting your first <strong>real estate leads for new agents</strong> might feel like the hardest thing you have ever done. You have no listings, no track record, no sphere of influence worth mentioning, and a marketing budget that is basically whatever is left over after your licensing fees. Sound familiar? You are not alone. Every single top producer in your market started in exactly the same place.</p>
 
-<p>Generating real estate leads for agents who are brand new is absolutely possible in 2026, even without spending thousands on Zillow or Realtor.com ads. This guide lays out a concrete, week-by-week plan to build your pipeline from zero using strategies that actually work, most of them free.</p>
+<p>Generating real estate leads for agents who are brand new is absolutely possible in 2027, even without spending thousands on Zillow or Realtor.com ads. This guide lays out a concrete, week-by-week plan to build your pipeline from zero using strategies that actually work, most of them free.</p>
 
 <h2>The New Agent Mindset: Treat Yourself Like a Business from Day One</h2>
 
@@ -104,9 +104,9 @@ export const article: BlogPost = {
 
 <h2>Building Your Online Presence for Long-Term Lead Flow</h2>
 
-<h3>Why Every Listing Needs Its Own Website in 2026</h3>
+<h3>Why Every Listing Needs Its Own Website in 2027</h3>
 
-<p>Buyers in 2026 expect more than an MLS listing with a few photos. They want immersive experiences: virtual tours, neighborhood data, instant answers to their questions. When you give each listing its own dedicated website, you are not just marketing that property. You are building your brand, capturing leads from every visitor, and creating shareable content that extends your reach far beyond the MLS.</p>
+<p>Buyers in 2027 expect more than an MLS listing with a few photos. They want immersive experiences: virtual tours, neighborhood data, instant answers to their questions. When you give each listing its own dedicated website, you are not just marketing that property. You are building your brand, capturing leads from every visitor, and creating shareable content that extends your reach far beyond the MLS.</p>
 
 <p>A dedicated property page also gives you something powerful for listing presentations. When you sit down with a potential seller and show them exactly how you will market their home, with its own website, AI chatbot, and lead capture system, you immediately differentiate yourself from agents who just stick it on the MLS and pray.</p>
 
@@ -219,7 +219,7 @@ export const article: BlogPost = {
 <h3>Should new agents buy leads from Zillow or Realtor.com?</h3>
 <p>Generally, no, not in your first 90 days. Purchased leads are expensive, most have long conversion timelines (three to six months), and they require strong follow-up systems and scripts to convert. New agents are better off mastering free and low-cost lead generation first, then investing in paid leads once they have the skills, systems, and cash flow to make them work. When you do start spending, start small and track your cost per acquisition carefully.</p>
 
-<h3>How important is social media for generating real estate leads in 2026?</h3>
+<h3>How important is social media for generating real estate leads in 2027?</h3>
 <p>Social media is essential, but not in the way most new agents think. It is not about going viral or getting thousands of followers. It is about staying top of mind with the people who already know you and demonstrating that you are an active, knowledgeable agent. When someone in your network decides to buy or sell, you want to be the first agent they think of. Consistent posting, three to five times per week with a mix of market data, property content, and personal updates, accomplishes that goal.</p>
 
 <h3>How do I compete with experienced agents who have more listings and bigger budgets?</h3>

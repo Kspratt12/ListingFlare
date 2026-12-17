@@ -14,7 +14,7 @@ export const article: BlogPost = {
     "trainual real estate",
     "trainual for brokerages",
     "real estate team training software",
-    "trainual review 2026",
+    "trainual review",
     "trainual pricing",
     "real estate onboarding software",
     "trainual vs",
@@ -33,7 +33,7 @@ export const article: BlogPost = {
 
 <p><strong>Trainual</strong> is one of the most popular platforms for building that system. It has gained real traction with real estate teams who are tired of reinventing the wheel every time a new agent joins. But is it worth the investment? Does it solve the right problems?</p>
 
-<p>This guide evaluates Trainual through the lens of real estate brokerages, based on the company's public documentation, pricing and feature descriptions. We have not run formal tests, so try any free trial with your own content before you pay. Here is our <strong>Trainual review for 2026</strong> - covering features, pricing, use cases, and whether it deserves a spot in your tech stack.</p>
+<p>This guide evaluates Trainual through the lens of real estate brokerages, based on the company's public documentation, pricing and feature descriptions. We have not run formal tests, so try any free trial with your own content before you pay. Here is our <strong>Trainual review</strong> - covering features, pricing, use cases, and whether it deserves a spot in your tech stack.</p>
 
 <img src="/blog/trainual/trainual.gif" alt="Trainual platform overview for real estate team training and onboarding" loading="lazy" />
 
@@ -54,7 +54,7 @@ export const article: BlogPost = {
 
 <p>The interface is clean and modern. Creating content in it feels similar to building pages in Notion or Google Docs - you add text blocks, drag in media, and organize everything into subjects and topics. There is no steep learning curve, which matters when the person building content is a busy broker, not a professional instructional designer.</p>
 
-<h2>Trainual Pricing in 2026</h2>
+<h2>Trainual Pricing (as of Early 2026)</h2>
 
 <p>Pricing is one of the first questions every brokerage asks, so here are the specifics. Trainual uses a seat-based pricing model with two main plans. Here is the breakdown as of early 2026:</p>
 

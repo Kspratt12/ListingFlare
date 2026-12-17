@@ -63,7 +63,7 @@ export const article: BlogPost = {
 
 <h2>The 7 Best AI Virtual Staging Tools</h2>
 
-<p>Using each company's public information, we reviewed each platform on five criteria: image quality, pricing, speed, design variety, and ease of use. Here are the seven tools that stood out as the best options for real estate agents in 2026.</p>
+<p>Using each company's public information, we reviewed each platform on five criteria: image quality, pricing, speed, design variety, and ease of use. Here are the seven tools that stood out as the best options for real estate agents in 2027.</p>
 
 <h3>1. REimagineHome</h3>
 

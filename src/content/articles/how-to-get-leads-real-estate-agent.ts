@@ -19,7 +19,7 @@ export const article: BlogPost = {
   coverImage: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=1200&h=630&fit=crop&q=80",
   coverImageAlt: "Real estate agent reviewing lead generation strategies on a laptop to get more clients",
   content: `
-<p>If you have ever wondered <strong>how to get leads as a real estate agent</strong>, you are not alone. Lead generation is one of the biggest challenges agents at every experience level report. The market in 2026 is more competitive than ever: buyers start their search online, attention spans are shorter, and the agents who win are the ones with a repeatable system for attracting and capturing new prospects. There are more channels available to you today than at any point in the industry's history.</p>
+<p>If you have ever wondered <strong>how to get leads as a real estate agent</strong>, you are not alone. Lead generation is one of the biggest challenges agents at every experience level report. The market in 2027 is more competitive than ever: buyers start their search online, attention spans are shorter, and the agents who win are the ones with a repeatable system for attracting and capturing new prospects. There are more channels available to you today than at any point in the industry's history.</p>
 
 <p>In this guide we break down 12 proven strategies for <strong>lead generation for real estate agents</strong> that are working right now. Whether you are a solo agent building your first pipeline or a team leader looking to scale, you will find actionable tactics you can implement this week. Let's dive in.</p>
 
@@ -35,7 +35,7 @@ export const article: BlogPost = {
 
 <h2>2. Social Media Marketing</h2>
 
-<p>Social media is no longer optional for agents who want a steady flow of inbound leads. The platforms that matter most in 2026 are Instagram, Facebook, and TikTok, each serving a slightly different purpose in your lead generation strategy.</p>
+<p>Social media is no longer optional for agents who want a steady flow of inbound leads. The platforms that matter most in 2027 are Instagram, Facebook, and TikTok, each serving a slightly different purpose in your lead generation strategy.</p>
 
 <p><strong>Instagram</strong> is ideal for showcasing listings with carousel posts, Reels, and Stories. Use Reels to give 60-second property walk-throughs and include a call to action directing viewers to your listing page or bio link. <strong>Facebook</strong> remains the strongest platform for local community engagement. Join neighborhood groups, share market updates, and run targeted ads to homeowners in specific zip codes. <strong>TikTok</strong> rewards personality and education: agents who post quick tips on the buying or selling process regularly attract thousands of views and direct messages from prospects.</p>
 
@@ -73,7 +73,7 @@ export const article: BlogPost = {
 
 <p>Publishing helpful content on your website is a long-term play for <strong>lead generation real estate agents</strong> can rely on month after month. When you write blog posts that answer the questions buyers and sellers are actually searching on Google, you attract organic traffic without paying for every click.</p>
 
-<p>Focus on locally relevant topics: "Best neighborhoods for families in [Your City]," "2026 property tax changes in [County]," or "How to stage your home to sell fast in [Market]." These long-tail keywords face less competition than broad national terms and attract prospects who are genuinely interested in your market area.</p>
+<p>Focus on locally relevant topics: "Best neighborhoods for families in [Your City]," "2027 property tax changes in [County]," or "How to stage your home to sell fast in [Market]." These long-tail keywords face less competition than broad national terms and attract prospects who are genuinely interested in your market area.</p>
 
 <p>Every blog post should include a clear call to action. Offer a downloadable resource like a home-seller checklist or a neighborhood comparison guide in exchange for an email address. This turns passive readers into leads you can nurture over time. Aim to publish at least two posts per month and promote each one through your email list and social channels to maximize reach. Over six to twelve months, a consistent content strategy can become one of your most cost-effective lead sources.</p>
 

@@ -136,7 +136,7 @@ export const article: BlogPost = {
 
 <p>Social media does not generate real estate leads the same way Google does. Google captures demand by reaching people actively searching. Social media <strong>creates demand</strong> because it puts you in front of people before they even realize they need an agent. That is why social media is a top-of-funnel play that feeds your other lead generation channels.</p>
 
-<p>The platforms that work best for real estate agents in 2026:</p>
+<p>The platforms that work best for real estate agents in 2027:</p>
 
 <h3>Instagram and Instagram Reels</h3>
 
@@ -265,13 +265,13 @@ export const article: BlogPost = {
 
 <ul>
 <li><strong>First-time homebuyer workshops</strong> - Partner with a mortgage broker and title company. Teach the homebuying process, cover down payment assistance programs, and collect contact info from every attendee. These workshops routinely attract 20 to 40 people, and 60 to 70 percent are ready to buy within the next 12 months</li>
-<li><strong>Home seller seminars</strong> - "How to Sell Your Home for Top Dollar in 2026" draws homeowners who are actively considering listing. Provide genuine market data and staging tips. Every attendee is a potential listing</li>
+<li><strong>Home seller seminars</strong> - "How to Sell Your Home for Top Dollar in 2027" draws homeowners who are actively considering listing. Provide genuine market data and staging tips. Every attendee is a potential listing</li>
 <li><strong>Community events</strong> - Sponsor a neighborhood block party, a holiday toy drive, or a local 5K run. These do not generate leads directly, but they build the name recognition and goodwill that make all of your other lead generation strategies more effective</li>
 </ul>
 
 <h2>14. Invest in Paid Lead Generation Platforms</h2>
 
-<p>Sometimes the fastest path to leads is buying them. Paid lead generation platforms give you an instant pipeline, but the quality and cost vary dramatically. Here is how the major platforms compare in 2026:</p>
+<p>Sometimes the fastest path to leads is buying them. Paid lead generation platforms give you an instant pipeline, but the quality and cost vary dramatically. Here is how the major platforms compare in 2027:</p>
 
 <table>
 <thead>

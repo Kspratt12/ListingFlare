@@ -3,7 +3,7 @@ import { BlogPost } from "@/lib/blog";
 export const article: BlogPost = {
   slug: "elevenlabs-review-real-estate-agents",
   title:
-    "ElevenLabs Review for Real Estate Agents (2026)",
+    "ElevenLabs Review for Real Estate Agents",
   description:
     "ElevenLabs review for real estate agents: pricing, voice cloning, listing voiceovers and multilingual use, and whether AI voice is worth it for you.",
   date: "2026-03-27",
@@ -15,7 +15,7 @@ export const article: BlogPost = {
     "elevenlabs real estate",
     "elevenlabs for realtors",
     "ai voice for real estate",
-    "elevenlabs review 2026",
+    "elevenlabs review",
     "ai tools for real estate agents",
     "text to speech real estate",
     "elevenlabs pricing",
@@ -38,7 +38,7 @@ export const article: BlogPost = {
 
 <p>That is where <strong>ElevenLabs</strong> comes in. It is the leading AI voice generation platform, and it produces voices so realistic that most listeners cannot tell the difference from a human recording. But is it actually useful for real estate agents? Is it worth the monthly cost? And how does it fit into your broader marketing stack?</p>
 
-<p>This guide looks at ElevenLabs through a real estate lens - listing voiceovers, social media content, multilingual presentations, and more - based on the company's public documentation, pricing and feature descriptions. We have not run formal tests, so try any free trial with your own content before you pay. Here is our <strong>ElevenLabs review for real estate agents</strong> in 2026.</p>
+<p>This guide looks at ElevenLabs through a real estate lens - listing voiceovers, social media content, multilingual presentations, and more - based on the company's public documentation, pricing and feature descriptions. We have not run formal tests, so try any free trial with your own content before you pay. Here is our <strong>ElevenLabs review for real estate agents</strong>.</p>
 
 <img src="/blog/elevenlabs/eleven-what-is.png" alt="ElevenLabs AI voice platform overview for real estate agents" loading="lazy" width="2546" height="1371" />
 
@@ -457,7 +457,7 @@ export const article: BlogPost = {
 
 <h2>Is ElevenLabs Worth It for Real Estate Agents? Our Verdict</h2>
 
-<p>After extensive testing across multiple use cases, here is our honest verdict on whether ElevenLabs is worth the investment for real estate agents in 2026.</p>
+<p>After extensive testing across multiple use cases, here is our honest verdict on whether ElevenLabs is worth the investment for real estate agents.</p>
 
 <p><strong>ElevenLabs is worth it if you:</strong></p>
 

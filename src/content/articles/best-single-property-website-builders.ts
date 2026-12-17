@@ -2,9 +2,9 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "best-single-property-website-builders",
-  title: "7 Best Single Property Website Builders (2026)",
+  title: "7 Best Single Property Website Builders (2027)",
   description:
-    "Compare the 7 best single property website builders for agents in 2026: pricing, pros, cons and lead capture. We make ListingFlare, one of the 7.",
+    "Compare the 7 best single property website builders for agents in 2027: pricing, pros, cons and lead capture. We make ListingFlare, one of the 7.",
   date: "2026-03-24",
   updated: "2026-11-13",
   author: "ListingFlare Team",
@@ -28,7 +28,7 @@ export const article: BlogPost = {
 
 <p>But which single property website builder should you use? Some are bloated with features you will never touch. Others look great but give you zero lead capture. And a few will nickel-and-dime you per listing until the cost makes no sense.</p>
 
-<p>We compared the seven most popular single property website builders for real estate agents in 2026 using each company's public pricing and feature information, and evaluated them on what actually matters: lead capture quality, setup speed, design, mobile experience, and cost at scale. If you want background on why single property websites matter in the first place, read our guide on <a href="/blog/how-to-create-a-single-property-website">how to create a single property website</a>.</p>
+<p>We compared the seven most popular single property website builders for real estate agents in 2027 using each company's public pricing and feature information, and evaluated them on what actually matters: lead capture quality, setup speed, design, mobile experience, and cost at scale. If you want background on why single property websites matter in the first place, read our guide on <a href="/blog/how-to-create-a-single-property-website">how to create a single property website</a>.</p>
 
 <p><em>Disclosure: we make ListingFlare, which is one of the seven tools below. We have tried to be fair, including where competitors are the better choice, but you should weigh our placement accordingly and confirm current pricing and features on each vendor's own site.</em></p>
 

@@ -3,7 +3,7 @@ import { BlogPost } from "@/lib/blog";
 export const article: BlogPost = {
   slug: "how-to-create-a-single-property-website",
   title:
-    "How to Create a Single Property Website (2026 Guide)",
+    "How to Create a Single Property Website (2027 Guide)",
   description:
     "Learn how to create a single property website that captures leads. Step-by-step guide with examples, tools and best practices for real estate agents.",
   date: "2026-03-14",
@@ -23,7 +23,7 @@ export const article: BlogPost = {
   coverImageAlt:
     "Modern property listing showcasing how to create a single property website for real estate",
   content: `
-<p>A single property website is a dedicated, standalone web page built for one listing and one listing only. No sidebar ads. No competing properties. No brokerage logo pushing yours to the corner. Just your listing, your brand, and a clear path for buyers to reach you. Top-producing agents have been using them for years, and in 2026, the tools have finally caught up to make them accessible to every agent, not just teams with big marketing budgets.</p>
+<p>A single property website is a dedicated, standalone web page built for one listing and one listing only. No sidebar ads. No competing properties. No brokerage logo pushing yours to the corner. Just your listing, your brand, and a clear path for buyers to reach you. Top-producing agents have been using them for years, and in 2027, the tools have finally caught up to make them accessible to every agent, not just teams with big marketing budgets.</p>
 
 <p>If you have ever sent a buyer to your MLS page only to watch them click away to Zillow, where three other agents are advertising on your own listing, you already understand the problem. A single property website solves it by giving you complete control over the buyer experience. This guide will walk you through exactly how to create one, what features matter most, and how to use single property websites to win more listings and capture more leads.</p>
 

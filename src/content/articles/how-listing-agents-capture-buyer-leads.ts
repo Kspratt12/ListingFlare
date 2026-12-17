@@ -30,7 +30,7 @@ export const article: BlogPost = {
 
 <p>The reality most listing agents do not want to face: <strong>every listing you take is a lead generation asset.</strong> Buyers are already interested in your property. They are already searching for it. The question is whether those buyers find you or find someone else. If you are not actively capturing buyer leads from your own listings, you are leaving tens of thousands of dollars on the table every year.</p>
 
-<p>In this guide, we will walk through five proven strategies that listing agents are using in 2026 to capture buyer leads directly. No portals. No middlemen. No paying for leads that should already be yours. Each strategy builds on the last, and together they create a complete lead capture system that turns every listing into a pipeline of new business.</p>
+<p>In this guide, we will walk through five proven strategies that listing agents are using in 2027 to capture buyer leads directly. No portals. No middlemen. No paying for leads that should already be yours. Each strategy builds on the last, and together they create a complete lead capture system that turns every listing into a pipeline of new business.</p>
 
 <img src="https://images.unsplash.com/photo-1560520031-3a4dc4e9de0c?w=800&h=450&fit=crop&q=80" alt="Modern home exterior with professional photography representing a listing that generates buyer leads for the listing agent" loading="lazy" width="800" height="450" />
 
@@ -71,7 +71,7 @@ export const article: BlogPost = {
 
 <p><a href="/signup">ListingFlare</a> makes this easy. You can create a professional single property website. Enter the listing details, upload your photos, and you have a dedicated URL ready to share. Each page includes a full-screen photo gallery, detailed property information, neighborhood data, and a built-in lead capture system. No design skills required. No developer needed. Just a polished, conversion-focused property page that makes your listing look incredible and captures every lead.</p>
 
-<p>The agents who are winning in 2026 are creating a single property website for every listing, every time. It is the foundation that the rest of these strategies build on. If you want to see how the finished product looks, you can <a href="/demo">view a demo listing here</a>.</p>
+<p>The agents who are winning in 2027 are creating a single property website for every listing, every time. It is the foundation that the rest of these strategies build on. If you want to see how the finished product looks, you can <a href="/demo">view a demo listing here</a>.</p>
 
 <p>For a step-by-step walkthrough of building your first property page, check out our guide on <a href="/blog/how-to-create-a-single-property-website">how to create a single property website</a>.</p>
 
@@ -125,7 +125,7 @@ export const article: BlogPost = {
 
 <p>One of the biggest advantages of QR codes is trackability. When you create unique QR codes for each marketing channel - one for the yard sign, one for flyers, one for postcards - you can see exactly which channels are generating the most traffic and leads. If your yard sign QR code is getting 50 scans per week but your postcards are only getting 5, you know where to double down.</p>
 
-<p>The technology has come a long way. Buyers in 2026 are completely comfortable scanning QR codes. It is second nature after years of restaurant menus, event check-ins, and payment apps. The agents who are not using QR codes are leaving easy leads on the table every single day.</p>
+<p>The technology has come a long way. Buyers in 2027 are completely comfortable scanning QR codes. It is second nature after years of restaurant menus, event check-ins, and payment apps. The agents who are not using QR codes are leaving easy leads on the table every single day.</p>
 
 <h2>Strategy 4 - Run Targeted Social Media Campaigns</h2>
 
@@ -282,7 +282,7 @@ export const article: BlogPost = {
 
 <p>The five strategies in this guide - single property websites, AI chatbots, QR codes, social media campaigns, and automated follow-up - give you a complete system for capturing buyer leads directly from your listings. No portals taking a cut. No competing agents in the sidebar. No leads disappearing into a voicemail at 9 PM. Every buyer who engages with your listing connects with you.</p>
 
-<p>The math is simple. The technology is accessible. The agents who implement this system in 2026 will build bigger pipelines, close more deals, and stop paying for leads that their own listings generated for free.</p>
+<p>The math is simple. The technology is accessible. The agents who implement this system in 2027 will build bigger pipelines, close more deals, and stop paying for leads that their own listings generated for free.</p>
 
 <p>Ready to capture every buyer lead your listings generate? <a href="/signup">Start your free 14-day trial with ListingFlare</a> and build your first single property website. Your listings are already doing the hard work. It is time you got the leads.</p>
 `,

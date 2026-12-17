@@ -2,9 +2,9 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "best-real-estate-software-for-listing-agents",
-  title: "Best Real Estate Software for Listing Agents (2026)",
+  title: "Best Real Estate Software for Listing Agents (2027)",
   description:
-    "The software a listing agent needs in 2026, by job: listing pages, lead capture, showings, follow-up, open houses and seller reports, plus what to skip.",
+    "The software a listing agent needs in 2027, by job: listing pages, lead capture, showings, follow-up, open houses and seller reports, plus what to skip.",
   date: "2026-10-25",
   author: "ListingFlare Team",
   category: "Listing Marketing",

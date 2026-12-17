@@ -3,7 +3,7 @@ import { BlogPost } from "@/lib/blog";
 export const article: BlogPost = {
   slug: "manychat-review-real-estate-agents",
   title:
-    "ManyChat Review for Real Estate Agents (2026)",
+    "ManyChat Review for Real Estate Agents",
   description:
     "ManyChat review for real estate agents: pricing, Instagram DM automation, Messenger chatbots and lead qualification flows to capture social media leads.",
   date: "2026-03-27",
@@ -15,7 +15,7 @@ export const article: BlogPost = {
     "manychat real estate",
     "manychat for realtors",
     "instagram lead generation real estate",
-    "manychat review 2026",
+    "manychat review",
     "facebook messenger chatbot real estate",
     "manychat pricing",
     "instagram dm automation real estate",
@@ -26,13 +26,13 @@ export const article: BlogPost = {
   coverImageAlt:
     "Smartphone showing Instagram and social media messaging apps representing automated DM lead generation for real estate agents",
   content: `
-<p>The reality of social media marketing for real estate agents in 2026: you can post the most beautiful listing photos, record the most polished Reels, and write the most engaging captions - but if you are not capturing leads from that content - with a tool like ManyChat automating your DMs - you are leaving money on the table.</p>
+<p>The reality of social media marketing for real estate agents today: you can post the most beautiful listing photos, record the most polished Reels, and write the most engaging captions - but if you are not capturing leads from that content - with a tool like ManyChat automating your DMs - you are leaving money on the table.</p>
 
 <p>Most agents fall into what we call the "post and pray" trap. They spend hours creating content, hit publish, and then hope that someone reaches out. Maybe a few people like the post. Maybe someone drops a comment. But turning that engagement into an actual lead? That requires a fast, personal response - and most agents simply cannot reply to every DM and comment within minutes while also showing homes, writing offers, and managing closings.</p>
 
 <p>This is the exact problem <strong>ManyChat</strong> was built to solve. It automates Instagram DMs, Facebook Messenger conversations, and WhatsApp messages so that every person who engages with your content gets an instant, personalized response - even at 2 AM on a Saturday.</p>
 
-<p>This guide looks at ManyChat specifically for real estate use cases - lead magnets, qualification flows, open house signups, listing inquiries, and follow-up sequences - based on the company's public documentation, pricing and feature descriptions. We have not run formal tests, so try any free trial with your own content before you pay. Here is our full <strong>ManyChat review for real estate agents</strong> heading into 2026.</p>
+<p>This guide looks at ManyChat specifically for real estate use cases - lead magnets, qualification flows, open house signups, listing inquiries, and follow-up sequences - based on the company's public documentation, pricing and feature descriptions. We have not run formal tests, so try any free trial with your own content before you pay. Here is our full <strong>ManyChat review for real estate agents</strong>.</p>
 
 <img src="/blog/manychat/manychat-1.png" alt="ManyChat automation platform for real estate lead generation" loading="lazy" width="2552" height="1437" />
 

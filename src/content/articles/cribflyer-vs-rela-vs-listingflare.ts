@@ -17,7 +17,7 @@ export const article: BlogPost = {
     "best single property website comparison",
     "cribflyer review",
     "rela vs cribflyer",
-    "single property website builder comparison 2026",
+    "single property website builder comparison 2027",
   ],
   readingTime: 16,
   coverImage:
@@ -29,7 +29,7 @@ export const article: BlogPost = {
 
 <p>Three platforms keep coming up in this space: CribFlyer, Rela, and ListingFlare. All three look professional, but they take very different approaches to what happens after a buyer lands on the page. This comparison breaks down the pricing, features, and weaknesses of each so you can decide which one actually fits your business.</p>
 
-<p>If you want a broader look at the full market, check out our roundup of the <a href="/blog/best-single-property-website-builders">best single property website builders</a> for 2026. This article goes deep on the three-way comparison agents ask about most.</p>
+<p>If you want a broader look at the full market, check out our roundup of the <a href="/blog/best-single-property-website-builders">best single property website builders</a> for 2027. This article goes deep on the three-way comparison agents ask about most.</p>
 
 <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=800&h=450&fit=crop&q=80" alt="Luxury home exterior photographed for a single property website listing page" loading="lazy" width="800" height="450" />
 
@@ -436,7 +436,7 @@ export const article: BlogPost = {
 
 <p><a href="/signup">Start your free 14-day ListingFlare trial</a> and see the difference on your next listing. No credit card required. Your first page goes live as soon as you publish.</p>
 
-<p>For more on building an effective listing marketing strategy, check out our guides on <a href="/blog/how-to-create-a-single-property-website">how to create a single property website</a> and <a href="/blog/best-single-property-website-builders">the best single property website builders for 2026</a>.</p>
+<p>For more on building an effective listing marketing strategy, check out our guides on <a href="/blog/how-to-create-a-single-property-website">how to create a single property website</a> and <a href="/blog/best-single-property-website-builders">the best single property website builders for 2027</a>.</p>
 
 <div class="faq-section">
 <h2>Frequently Asked Questions</h2>
