@@ -6,14 +6,14 @@ import { getAllPosts } from "@/lib/blog";
 import type { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "Real Estate Agent Blog: Lead Generation & Tips",
+  title: "Real Estate Agent Blog: Leads & Listing Tips",
   description:
     "Expert articles on real estate lead generation, listing marketing, and home selling. Actionable strategies to help agents grow their business in 2026.",
   alternates: {
     canonical: "https://www.listingflare.com/blog",
   },
   openGraph: {
-    title: "Real Estate Agent Blog: Lead Generation & Tips | ListingFlare",
+    title: "Real Estate Agent Blog: Leads & Listing Tips | ListingFlare",
     description:
       "Expert articles on real estate lead generation, listing marketing, and home selling strategies.",
     url: "https://www.listingflare.com/blog",
@@ -21,7 +21,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Real Estate Agent Blog: Lead Generation & Tips | ListingFlare",
+    title: "Real Estate Agent Blog: Leads & Listing Tips | ListingFlare",
     description:
       "Expert articles on real estate lead generation, listing marketing, and home selling strategies.",
     images: [{ url: "/opengraph-image", width: 1200, height: 630, alt: "ListingFlare" }],

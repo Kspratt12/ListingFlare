@@ -4,7 +4,7 @@ export const article: BlogPost = {
   slug: "virtual-open-house",
   title: "How to Host a Virtual Open House (Step-by-Step Guide)",
   description:
-    "How to host a virtual open house: live video, recorded tour or 3D tour, a step-by-step plan, an equipment checklist, and how to capture and follow up with viewers.",
+    "How to host a virtual open house: live video, recorded tour or 3D tour, a step-by-step plan, an equipment checklist, and how to follow up with viewers.",
   date: "2026-11-14",
   author: "ListingFlare Team",
   category: "Open Houses",

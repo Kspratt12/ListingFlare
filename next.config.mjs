@@ -32,6 +32,16 @@ const nextConfig = {
         destination: "/blog/real-estate-leads-for-new-agents",
         permanent: true,
       },
+      {
+        source: "/blog/how-to-create-single-property-website",
+        destination: "/blog/how-to-create-a-single-property-website",
+        permanent: true,
+      },
+      {
+        source: "/blog/how-to-market-real-estate-listing",
+        destination: "/blog/how-to-market-a-real-estate-listing",
+        permanent: true,
+      },
     ];
   },
   // Security + caching headers

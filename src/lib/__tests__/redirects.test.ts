@@ -24,12 +24,14 @@ function liveSlugs(): Set<string> {
 }
 const blog = (r: Rule[]) => r.filter((x) => x.source.startsWith("/blog/"));
 
-test("the two near-miss blog URLs redirect permanently to their exact live equivalents", async () => {
+test("the near-miss blog URLs redirect permanently to their exact live equivalents", async () => {
   const b = blog(await rules());
   const map = Object.fromEntries(b.map((r) => [r.source, r.destination]));
   assert.deepEqual(map, {
     "/blog/best-lead-generation-tools-real-estate-agents": "/blog/best-lead-generation-tools-for-real-estate-agents",
     "/blog/real-estate-leads-new-agents": "/blog/real-estate-leads-for-new-agents",
+    "/blog/how-to-create-single-property-website": "/blog/how-to-create-a-single-property-website",
+    "/blog/how-to-market-real-estate-listing": "/blog/how-to-market-a-real-estate-listing",
   });
   assert.ok(b.every((r) => r.permanent === true));
 });
