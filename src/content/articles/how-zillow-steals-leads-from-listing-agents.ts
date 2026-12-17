@@ -91,6 +91,7 @@ export const article: BlogPost = {
 <li><a href="/blog/zillow-premier-agent-cost-alternatives">Zillow Premier Agent cost and alternatives</a></li>
 <li><a href="/blog/listingflare-review">ListingFlare review: features, pricing and who it is not for</a></li>
 <li><a href="/blog/real-estate-yard-sign-qr-code">How to set up a yard sign QR code</a></li>
+<li><a href="/blog/how-listing-agents-capture-buyer-leads">5 ways listing agents can capture buyer leads directly</a></li>
 </ul>
 
 <div class="faq-section">

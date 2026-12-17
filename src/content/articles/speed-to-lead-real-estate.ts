@@ -105,7 +105,7 @@ export const article: BlogPost = {
 
 <h2>Track Your Own Response Time</h2>
 
-<p>You cannot improve what you do not measure. For two weeks, record the time each inquiry arrives and the time of your first reply. Most agents are surprised. Use the <a href="/free-real-estate-templates">free lead follow-up tracker</a> or any spreadsheet with four columns: lead, time received, time replied, outcome. After two weeks, compare reply time with outcome in your own data. That tells you more about your market than any national study.</p>
+<p>You cannot improve what you do not measure. For two weeks, record the time each inquiry arrives and the time of your first reply. Most agents are surprised. Use the <a href="/free-real-estate-templates">free lead follow-up tracker</a> or any spreadsheet with four columns: lead, time received, time replied, outcome. After two weeks, compare reply time with outcome in your own data. That tells you more about your market than any national study. Once you are replying quickly, decide which leads deserve the most follow-up with simple <a href="/blog/lead-scoring-criteria-real-estate-agents">lead scoring criteria</a>.</p>
 
 <h2>Mistakes That Waste a Fast Reply</h2>
 

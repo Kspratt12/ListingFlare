@@ -2,6 +2,8 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "home-staging-tips-to-sell-your-house-faster",
+  noindex: true,
+  noindexReason: "off-topic",
   title: "Home Staging Tips to Sell Your House Faster",
   description:
     "Professional home staging tips that help your house sell faster and for more money. 12 expert strategies from decluttering to curb appeal that buyers love.",

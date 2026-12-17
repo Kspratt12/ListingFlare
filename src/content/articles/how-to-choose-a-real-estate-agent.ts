@@ -2,6 +2,8 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "how-to-choose-a-real-estate-agent",
+  noindex: true,
+  noindexReason: "off-topic",
   title:
     "How to Choose a Real Estate Agent: 8 Questions to Ask",
   description:

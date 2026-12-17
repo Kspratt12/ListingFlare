@@ -7,6 +7,10 @@ export interface BlogPost {
   // Keeps an out-of-date article out of search results and the sitemap, and
   // shows readers an "out of date" notice, until it is rewritten.
   noindex?: boolean;
+  // Why the article is noindexed. "outdated" (the default) shows readers the "being
+  // updated" notice. "off-topic" is for evergreen consumer articles kept for readers
+  // but outside the site's audience of listing agents: no notice is shown.
+  noindexReason?: "outdated" | "off-topic";
   author: string;
   category: string;
   keywords: string[];

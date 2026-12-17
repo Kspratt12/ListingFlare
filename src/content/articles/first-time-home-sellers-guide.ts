@@ -2,6 +2,8 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "first-time-home-sellers-guide",
+  noindex: true,
+  noindexReason: "off-topic",
   title:
     "First-Time Home Seller's Guide: Step-by-Step (2026)",
   description:
