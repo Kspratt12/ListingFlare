@@ -3,7 +3,7 @@ import { BlogPost } from "@/lib/blog";
 export const article: BlogPost = {
   slug: "single-property-website-vs-zillow-showcase",
   title:
-    "Single-Property Website vs Zillow Showcase (2026)",
+    "Single-Property Website vs Zillow Showcase (2027)",
   description:
     "A single-property website keeps buyers and leads on your page; a portal listing shares the screen with other agents. When each wins, and how to use both.",
   date: "2026-10-22",

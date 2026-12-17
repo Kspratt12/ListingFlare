@@ -27,7 +27,7 @@ export const article: BlogPost = {
 
 <p>But not every agent needs a social-first platform. If your priority is capturing buyer leads from your active listings - not posting to Instagram three times a day - PropertySimple might not be the right fit. And you are not alone in thinking that. More agents are searching for PropertySimple alternatives that focus on listing-level marketing, single property websites, and AI-powered lead capture tied to specific homes.</p>
 
-<p>This guide breaks down the five best PropertySimple alternatives in 2026, compares them feature by feature, and helps you decide which one matches how you actually work. Whether you want better per-listing tools, lower pricing, or a completely different approach to lead generation, there is an option here for you.</p>
+<p>This guide breaks down the five best PropertySimple alternatives in 2027, compares them feature by feature, and helps you decide which one matches how you actually work. Whether you want better per-listing tools, lower pricing, or a completely different approach to lead generation, there is an option here for you.</p>
 
 <h2>What Is PropertySimple?</h2>
 

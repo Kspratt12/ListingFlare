@@ -139,7 +139,7 @@ export const article: BlogPost = {
 
 <p>When a buyer searches "homes for sale in [your neighborhood]" or "best neighborhoods in [your city] for families," who shows up? If the answer is Zillow and Realtor.com, you are losing leads before the buyer even knows you exist.</p>
 
-<p>The fix is creating blog content that targets the same local keywords buyers are searching for. When your website ranks for "best neighborhoods in Raleigh NC for young professionals" or "2026 housing market forecast [your city]," you capture that buyer on your own site where you control the experience.</p>
+<p>The fix is creating blog content that targets the same local keywords buyers are searching for. When your website ranks for "best neighborhoods in Raleigh NC for young professionals" or "2027 housing market forecast [your city]," you capture that buyer on your own site where you control the experience.</p>
 
 <p>Focus on these content types:</p>
 
@@ -299,7 +299,7 @@ export const article: BlogPost = {
 
 <p>Every day you rely solely on Zillow for buyer leads is a day you are paying for prospects that your own listings generated. The buyers are already interested in your property. Your job is to make sure they find you, not a Zillow Premier Agent who paid for your zip code.</p>
 
-<p>The agents who will dominate in 2026 and beyond are the ones who <strong>own their lead generation</strong>. They create dedicated property websites. They drive traffic through social media, email, video, and local SEO. They capture every lead on pages they control. And they never pay a portal for a lead that should have been theirs in the first place.</p>
+<p>The agents who will dominate in 2027 and beyond are the ones who <strong>own their lead generation</strong>. They create dedicated property websites. They drive traffic through social media, email, video, and local SEO. They capture every lead on pages they control. And they never pay a portal for a lead that should have been theirs in the first place.</p>
 
 <p>Ready to take control of your leads? <a href="/signup">Start your free 14-day trial with ListingFlare</a> and create your first single-property website. Your listings are already doing the work. It is time you got the credit.</p>
 `,

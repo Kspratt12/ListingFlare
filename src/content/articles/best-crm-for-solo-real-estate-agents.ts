@@ -2,9 +2,9 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "best-crm-for-solo-real-estate-agents",
-  title: "Best CRM for Solo Real Estate Agents (2026 Picks by Budget)",
+  title: "Best CRM for Solo Real Estate Agents (2027 Picks by Budget)",
   description:
-    "How a solo agent should choose a real estate CRM in 2026: three price bands, what to look for, popular options and when a lighter lead dashboard is enough.",
+    "How a solo agent should choose a real estate CRM in 2027: three price bands, what to look for, popular options and when a lighter lead dashboard is enough.",
   date: "2026-10-25",
   author: "ListingFlare Team",
   category: "Agent Growth",

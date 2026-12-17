@@ -3,9 +3,9 @@ import { downloadBox } from "@/content/templates";
 
 export const article: BlogPost = {
   slug: "best-open-house-apps",
-  title: "Best Open House Apps for Agents (2026): Sign-In Compared",
+  title: "Best Open House Apps for Agents (2027): Sign-In Compared",
   description:
-    "Compare open house sign-in apps for 2026: Spacio, Curb Hero, Open Home Pro, Happy Open House and ListingFlare, with reported pricing and how to choose.",
+    "Compare open house sign-in apps for 2027: Spacio, Curb Hero, Open Home Pro, Happy Open House and ListingFlare, with reported pricing and how to choose.",
   date: "2026-10-25",
   author: "ListingFlare Team",
   category: "Open Houses",

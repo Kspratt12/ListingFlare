@@ -2,7 +2,7 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "zillow-premier-agent-cost-alternatives",
-  title: "Zillow Premier Agent Cost in 2026 and Better Alternatives",
+  title: "Zillow Premier Agent Cost in 2027 and Better Alternatives",
   description:
     "What Zillow Premier Agent costs, how Zillow Preferred works, how to calculate cost per closed deal and alternatives that put leads on your own pages.",
   date: "2026-10-25",

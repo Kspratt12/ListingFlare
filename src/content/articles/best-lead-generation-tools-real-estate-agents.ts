@@ -2,9 +2,9 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "best-lead-generation-tools-for-real-estate-agents",
-  title: "Best Lead Generation Tools for Real Estate Agents in 2026",
+  title: "Best Lead Generation Tools for Real Estate Agents in 2027",
   description:
-    "Compare the best lead generation tools for real estate agents in 2026. From single-property websites to CRMs, find the right tools to fill your pipeline.",
+    "Compare the best lead generation tools for real estate agents in 2027. From single-property websites to CRMs, find the right tools to fill your pipeline.",
   date: "2026-03-12",
   updated: "2026-11-12",
   author: "ListingFlare Team",
@@ -60,7 +60,7 @@ export const article: BlogPost = {
 
 <h2>2. CRM Systems</h2>
 
-<p>A CRM is the backbone of your lead management. Even the best lead generation for real estate agents falls flat if you cannot organize, nurture, and follow up with those leads systematically. For agents evaluating their CRM options, we also compared the <a href="/blog/follow-up-boss-alternatives">best Follow Up Boss alternatives</a> with honest pricing and feature breakdowns. Here are three CRMs worth considering in 2026.</p>
+<p>A CRM is the backbone of your lead management. Even the best lead generation for real estate agents falls flat if you cannot organize, nurture, and follow up with those leads systematically. For agents evaluating their CRM options, we also compared the <a href="/blog/follow-up-boss-alternatives">best Follow Up Boss alternatives</a> with honest pricing and feature breakdowns. Here are three CRMs worth considering in 2027.</p>
 
 <h3>Follow Up Boss</h3>
 
@@ -122,7 +122,7 @@ export const article: BlogPost = {
 
 <h2>4. Social Media Tools</h2>
 
-<p>Social media is not optional for agents in 2026. Buyers and sellers check your Instagram and Facebook before they call you. But spending hours creating and posting content every day is not a good use of your time either. These tools help you stay visible without becoming a full-time content creator.</p>
+<p>Social media is not optional for agents in 2027. Buyers and sellers check your Instagram and Facebook before they call you. But spending hours creating and posting content every day is not a good use of your time either. These tools help you stay visible without becoming a full-time content creator.</p>
 
 <h3>Canva</h3>
 

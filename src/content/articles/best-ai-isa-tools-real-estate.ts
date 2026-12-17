@@ -3,7 +3,7 @@ import { BlogPost } from "@/lib/blog";
 export const article: BlogPost = {
   slug: "best-ai-isa-tools-real-estate",
   title:
-    "Best AI ISA Tools for Real Estate Agents (2026)",
+    "Best AI ISA Tools for Real Estate Agents (2027)",
   description:
     "Compare AI inside sales agent tools for real estate. See how each handles lead follow-up, qualification and appointment setting, plus pricing.",
   date: "2026-03-28",

@@ -2,7 +2,7 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "best-showing-scheduling-software-real-estate",
-  title: "Best Showing Scheduling Software for Real Estate (2026)",
+  title: "Best Showing Scheduling Software for Real Estate (2027)",
   description:
     "Showing coordination, appointment booking and property-page requests are different jobs. Which one you need, and how ListingFlare handles showing requests.",
   date: "2026-10-25",

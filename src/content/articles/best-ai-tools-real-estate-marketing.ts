@@ -3,7 +3,7 @@ import { BlogPost } from "@/lib/blog";
 export const article: BlogPost = {
   slug: "best-ai-tools-real-estate-marketing",
   title:
-    "10 Best AI Tools for Real Estate Marketing (2026)",
+    "10 Best AI Tools for Real Estate Marketing (2027)",
   description:
     "The 10 best AI tools for real estate marketing, from listing descriptions and video editing to headshots, ads and lead capture, with pricing and use cases.",
   date: "2026-03-22",
@@ -376,7 +376,7 @@ export const article: BlogPost = {
 
 <p>For a deeper look at how AI is transforming every aspect of real estate, read our complete guide on <a href="/blog/ai-for-real-estate-agents">AI for real estate agents</a>. And for a full breakdown of lead generation strategies both AI-powered and traditional, check out our <a href="/blog/real-estate-lead-generation">real estate lead generation guide</a>.</p>
 
-<h2>Final Verdict: The Best AI Tools for Real Estate Marketing in 2026</h2>
+<h2>Final Verdict: The Best AI Tools for Real Estate Marketing in 2027</h2>
 
 <p>The <strong>best AI tools for real estate marketing</strong> are the ones that save you real hours every week and either generate leads or help you close more deals. You do not need all 10 tools on this list. Start with one core platform that handles your biggest bottleneck, whether that is listing marketing, video production, or follow-up automation, and build from there.</p>
 

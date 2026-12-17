@@ -67,7 +67,7 @@ test("lead follow-up tracker: spreadsheet version is registered and exists", () 
 
 test("best AI tools: covers other agent tools with working links, a new FAQ, and keeps its title", () => {
   const p = post("best-ai-tools-for-realtors");
-  assert.equal(p.title, "Best AI Tools for Realtors (2026): 10 Picks for Agents");
+  assert.equal(p.title, "Best AI Tools for Realtors (2027): 10 Picks for Agents");
   assert.equal(p.updated, "2026-11-14");
   assert.match(p.description, /real estate agent tools/);
   assert.ok(p.description.length >= 70 && p.description.length <= 165);

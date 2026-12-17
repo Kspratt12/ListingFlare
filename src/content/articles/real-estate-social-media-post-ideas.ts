@@ -5,7 +5,7 @@ export const article: BlogPost = {
   title:
     "30 Real Estate Social Media Post Ideas for Leads",
   description:
-    "30 real estate social media post ideas for Instagram, Facebook and TikTok that help attract followers and generate leads in 2026. Never run out of content.",
+    "30 real estate social media post ideas for Instagram, Facebook and TikTok that help attract followers and generate leads in 2027. Never run out of content.",
   date: "2026-03-04",
   author: "ListingFlare Team",
   category: "Social Media",
@@ -22,7 +22,7 @@ export const article: BlogPost = {
   coverImageAlt:
     "Smartphone displaying real estate social media post ideas with engagement notifications",
   content: `
-<p>Social media is the single most powerful free marketing channel available to real estate agents in 2026. No ad spend required, no gatekeepers, no permission needed. Just your phone, a few minutes a day, and content that makes people stop scrolling. The problem? Most agents stare at their screen thinking, "What do I even post?", and then post nothing at all.</p>
+<p>Social media is the single most powerful free marketing channel available to real estate agents in 2027. No ad spend required, no gatekeepers, no permission needed. Just your phone, a few minutes a day, and content that makes people stop scrolling. The problem? Most agents stare at their screen thinking, "What do I even post?", and then post nothing at all.</p>
 
 <p>That cycle ends today. Below are <strong>30 real estate social media post ideas</strong> organized by category, ready for Instagram, Facebook, TikTok, and LinkedIn. Each one is designed to build your brand, attract followers, and, most importantly, <strong>generate actual leads</strong>. Bookmark this page, pick one idea, and post it today.</p>
 
@@ -44,7 +44,7 @@ export const article: BlogPost = {
 
 <h3>4. Property Video Walkthrough (Reels/TikTok)</h3>
 
-<p>Short-form video is where the reach lives in 2026. Film a 30-60 second walkthrough set to trending audio. Start with a hook like "This \$425K home has the best kitchen I've listed all year" and let the visuals do the rest. Keep the camera moving, use natural light, and don't overthink it. Authentic performs better than polished on Reels and TikTok.</p>
+<p>Short-form video is where the reach lives in 2027. Film a 30-60 second walkthrough set to trending audio. Start with a hook like "This \$425K home has the best kitchen I've listed all year" and let the visuals do the rest. Keep the camera moving, use natural light, and don't overthink it. Authentic performs better than polished on Reels and TikTok.</p>
 
 <h3>5. Drone and Aerial Shots</h3>
 
@@ -84,7 +84,7 @@ export const article: BlogPost = {
 
 <h3>13. "X Things to Know Before Selling Your Home"</h3>
 
-<p>Listicle-style posts work on every platform. "5 things to know before selling your home in 2026" as a carousel or Reel hits the sweet spot of educational and practical. Cover topics like pricing strategy, pre-listing repairs, timing, staging, and choosing the right agent. Sellers who are 3-6 months out from listing will save this post and remember you when the time comes.</p>
+<p>Listicle-style posts work on every platform. "5 things to know before selling your home in 2027" as a carousel or Reel hits the sweet spot of educational and practical. Cover topics like pricing strategy, pre-listing repairs, timing, staging, and choosing the right agent. Sellers who are 3-6 months out from listing will save this post and remember you when the time comes.</p>
 
 <h3>14. Home Maintenance Seasonal Checklist</h3>
 
@@ -176,7 +176,7 @@ export const article: BlogPost = {
 <li><strong>Post at the right times.</strong> For real estate content, Tuesday through Thursday tends to perform best. Aim for 9:00 AM when people are starting their day or 7:00 PM when they're scrolling after dinner. Test different times and check your analytics to find what works for your specific audience.</li>
 <li><strong>Use the right format for the right goal.</strong> Reels and TikTok are your best tools for reaching new people. Stories are where you deepen engagement with your existing followers. Feed posts and carousels build authority and get saved for later. Use all three intentionally.</li>
 <li><strong>Reply to every comment and DM.</strong> This is non-negotiable. Every comment is a potential lead, and every unanswered DM is a missed opportunity. The algorithm also rewards posts with active conversations in the comments. Reply quickly, reply thoughtfully, and ask a follow-up question to keep the conversation going.</li>
-<li><strong>Use 3-5 relevant hashtags, not 30.</strong> The days of stuffing 30 hashtags into your caption are over. In 2026, platforms reward relevance over volume. Use a mix of location-based hashtags (#RaleighRealEstate), niche hashtags (#FirstTimeHomeBuyer), and one broad hashtag (#RealEstateAgent). That's plenty.</li>
+<li><strong>Use 3-5 relevant hashtags, not 30.</strong> The days of stuffing 30 hashtags into your caption are over. In 2027, platforms reward relevance over volume. Use a mix of location-based hashtags (#RaleighRealEstate), niche hashtags (#FirstTimeHomeBuyer), and one broad hashtag (#RealEstateAgent). That's plenty.</li>
 <li><strong>Always include a call to action.</strong> Every post should tell people what to do next. "DM me for details." "Save this for later." "Drop a comment below." "Click the link in my bio." Without a CTA, even great content generates impressions but not leads.</li>
 </ul>
 
@@ -204,7 +204,7 @@ export const article: BlogPost = {
 <p>Aim for 3-5 posts per week across your main platform. Consistency matters more than frequency. It's better to post 3 times a week every week than to post daily for two weeks and then disappear for a month. Start with a manageable schedule and increase once you build the habit.</p>
 
 <h3>Which social media platform is best for real estate agents?</h3>
-<p>Instagram and Facebook remain the strongest platforms for real estate agents in 2026 because they support photos, video, Stories, and long-form captions. TikTok is excellent for reaching younger and first-time buyers. LinkedIn works well for luxury and commercial agents. Pick one platform to master first, then expand.</p>
+<p>Instagram and Facebook remain the strongest platforms for real estate agents in 2027 because they support photos, video, Stories, and long-form captions. TikTok is excellent for reaching younger and first-time buyers. LinkedIn works well for luxury and commercial agents. Pick one platform to master first, then expand.</p>
 
 <h3>Do I need to use video for real estate social media?</h3>
 <p>Yes, video is no longer optional. Reels and TikTok videos receive significantly more reach than static photo posts on every major platform. Your videos don't need to be professionally produced. A 30-second walkthrough filmed on your phone with natural light and trending audio will outperform a \$2,000 production most of the time.</p>

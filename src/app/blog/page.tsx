@@ -8,7 +8,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Real Estate Agent Blog: Leads & Listing Tips",
   description:
-    "Expert articles on real estate lead generation, listing marketing, and home selling. Actionable strategies to help agents grow their business in 2026.",
+    "Expert articles on real estate lead generation, listing marketing, and home selling. Actionable strategies to help agents grow their business in 2027.",
   alternates: {
     canonical: "https://www.listingflare.com/blog",
   },
