@@ -2,6 +2,8 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "how-much-does-it-cost-to-sell-a-house",
+  noindex: true,
+  noindexReason: "off-topic",
   title:
     "How Much Does It Cost to Sell a House? (2026)",
   description:

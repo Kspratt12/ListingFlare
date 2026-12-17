@@ -2,6 +2,8 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "moving-to-raleigh-nc-guide",
+  noindex: true,
+  noindexReason: "off-topic",
   title:
     "Moving to Raleigh NC: Neighborhoods & Cost of Living",
   description:

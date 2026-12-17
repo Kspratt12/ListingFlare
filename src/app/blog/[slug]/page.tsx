@@ -379,7 +379,7 @@ export default async function BlogPostPage({ params }: Props) {
           <CopyLinkButton url={articleUrl} />
         </div>
 
-        {post.noindex && (
+        {post.noindex && post.noindexReason !== "off-topic" && (
           <div className="mt-8 rounded-lg border border-amber-200 bg-amber-50 p-4 text-sm text-amber-900">
             <strong>This article is being updated.</strong> Prices, features, market figures and
             other details may have changed since it was written. Treat anything time-sensitive
