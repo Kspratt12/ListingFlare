@@ -125,12 +125,13 @@ export default function PropertyAttributes(props: Props) {
     { label: "Annual Property Tax", value: formatMoney(props.propertyTaxAnnual) },
     {
       label: "HOA",
-      value:
-        props.hoaRequired === false && props.hoaFeeMonthly == null
-          ? "No HOA"
-          : props.hoaFeeMonthly
-            ? `${formatMoney(props.hoaFeeMonthly)}/mo`
-            : null,
+      // The listing form's HOA box starts unchecked, so false means "not entered". Never publish
+      // it as a no-HOA claim (same rule as lib/listingAiContext.ts).
+      value: props.hoaFeeMonthly
+        ? `${formatMoney(props.hoaFeeMonthly)}/mo`
+        : props.hoaRequired === true
+          ? "Yes (ask agent for fee)"
+          : null,
     },
   ];
 
