@@ -9,7 +9,7 @@ export const article: BlogPost = {
   description:
     "Find out exactly how much it costs to sell a house in 2026. From agent commissions to closing costs, here's every fee sellers need to budget for.",
   date: "2026-02-18",
-  updated: "2026-11-13",
+  updated: "2026-12-21",
   author: "ListingFlare Team",
   category: "Home Selling",
   keywords: [
@@ -199,7 +199,7 @@ export const article: BlogPost = {
   <li><strong>Account for any additional costs.</strong> Capital gains tax, HOA fees, home warranty, and prepayment penalties if applicable.</li>
 </ol>
 
-<p>The number you're left with is your estimated net proceeds. Run this calculation before you commit to selling so you know exactly what to expect.</p>
+<p>The number you're left with is your estimated net proceeds. Run this calculation before you commit to selling. Our free <a href="/seller-net-sheet-calculator">seller net sheet calculator</a> does the math and lets you compare offers side by side.</p>
 
 <div class="faq-section">
 <h2>Frequently Asked Questions</h2>

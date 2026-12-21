@@ -197,6 +197,24 @@ export const sellerUpdate = {
   ],
 }
 
+export const sellerNetSheet = {
+  file: "seller-net-sheet-template",
+  title: "Seller Net Sheet",
+  subtitle: "An estimate of what the seller keeps after the sale. Use one column per offer or price. Agent fees are negotiable, so fill in your own.",
+  blocks: [
+    { t: "h2", text: "Property" },
+    { t: "fields", rows: [["Property address"], ["Seller name(s)", "Date"], ["Prepared by", "Phone"], ["Expected closing date"]] },
+    { t: "h2", text: "Estimated net to seller" },
+    { t: "note", text: "Start with the sale price, subtract each cost, then subtract the loan payoffs. What is left is the estimated net." },
+    { t: "table", cols: [["Item", 44], ["Offer or price 1", 28], ["Offer or price 2", 28]], rows: 14, labels: ["Sale price", "Listing agent fee", "Buyer's agent fee, if seller pays", "Credits to the buyer", "Transfer tax", "Title, escrow and closing fees", "Property taxes owed at closing", "HOA dues and fees", "Repairs before closing", "Other costs", "Mortgage payoff", "Other loans or liens", "Total costs and payoffs", "ESTIMATED NET TO SELLER"] },
+    { t: "h2", text: "Notes" },
+    { t: "lines", n: 3 },
+    { t: "h2", text: "Before you share it" },
+    { t: "checks", items: ["Payoff amount came from the lender, not the monthly statement", "Closing fees are a quote from the title company or attorney", "Transfer tax checked for the state, county and city"] },
+    { t: "note", text: "This is an estimate, not a closing statement. Final figures come from the lender and the title company or closing attorney. It does not include income tax on the sale. General guidance, not legal or tax advice." },
+  ],
+}
+
 export const propertyWebsite = {
   file: "single-property-website-template",
   title: "Single Property Website: Content Template",
@@ -432,4 +450,4 @@ export const leadFollowUpTracker = {
 
 
 /** Every template model by its id (the file name in public/downloads). */
-export const TEMPLATE_MODELS = Object.fromEntries([listingPresentation, openHouseSignIn, openHouseSignInSimple, openHouseSignInDetailed, openHouseSignInCards, openHouseFlyer, buyerQuestionnaire, sellerUpdate, propertyWebsite, openHouseChecklist, marketingPlan, preListing, leadResponseScripts, listingFaqWorksheet, leadFollowUpTracker].map((m) => [m.file, m]))
+export const TEMPLATE_MODELS = Object.fromEntries([listingPresentation, openHouseSignIn, openHouseSignInSimple, openHouseSignInDetailed, openHouseSignInCards, openHouseFlyer, buyerQuestionnaire, sellerUpdate, sellerNetSheet, propertyWebsite, openHouseChecklist, marketingPlan, preListing, leadResponseScripts, listingFaqWorksheet, leadFollowUpTracker].map((m) => [m.file, m]))

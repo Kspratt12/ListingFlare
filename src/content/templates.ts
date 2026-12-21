@@ -235,6 +235,15 @@ export const TEMPLATES: Template[] = [
     ],
   },
   {
+    id: "seller-net-sheet-template",
+    title: "Seller net sheet",
+    description: "A blank net sheet with two columns, so a seller can compare two offers or two prices. Every line is there, from agent fees to loan payoffs.",
+    guideHref: "/seller-net-sheet-calculator",
+    guideLabel: "Use the calculator instead",
+    preview: { src: "/templates/seller-net-sheet-template-preview.jpg", alt: "Page 1 of the seller net sheet template: property details, then a table with sale price, agent fees, closing costs, loan payoffs and estimated net for two offers", width: 826, height: 1069 },
+    files: [pdf("seller-net-sheet-template"), fillable("seller-net-sheet-template"), word("seller-net-sheet-template")],
+  },
+  {
     id: "seller-update-report-template",
     title: "Seller update report",
     description:

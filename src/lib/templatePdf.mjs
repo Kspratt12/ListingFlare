@@ -153,7 +153,13 @@ export function buildTemplatePdf(model, { fillable = false, theme = null, title 
         if (y + rowH > H - FOOT) { doc.addPage(); y = M; header() }
         let x = M
         doc.setDrawColor(190, 190, 200); doc.setLineWidth(0.25)
-        widths.forEach((w, ci) => { doc.rect(x, y, w, rowH); addField(x + 0.4, y + 0.4, w - 0.8, rowH - 0.8, `r${r + 1}_${b.cols[ci][0].replace(/[^A-Za-z0-9]+/g, "_").slice(0, 16)}`); x += w })
+        widths.forEach((w, ci) => {
+          doc.rect(x, y, w, rowH)
+          // Tables with labels print a name in the first column instead of leaving it blank.
+          if (ci === 0 && b.labels?.[r]) { doc.setFont("helvetica", r === b.rows - 1 ? "bold" : "normal"); doc.setFontSize(8.5); dark(); doc.text(b.labels[r], x + 1.8, y + rowH / 2 + 1.4) }
+          else addField(x + 0.4, y + 0.4, w - 0.8, rowH - 0.8, `r${r + 1}_${b.cols[ci][0].replace(/[^A-Za-z0-9]+/g, "_").slice(0, 16)}`)
+          x += w
+        })
         y += rowH
       }
       y += b.rowH ? 5 : 3

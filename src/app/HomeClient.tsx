@@ -1658,6 +1658,7 @@ function LandingPageInner({ posts, showHomesLink = false }: { posts: LatestPost[
               { href: "/real-estate-lead-capture-software", title: "Real Estate Lead Capture Software", text: "Capture and follow up with leads you own." },
               { href: "/listingflare-vs-rela", title: "ListingFlare vs Rela", text: "A side-by-side feature comparison." },
               { href: "/listingflare-vs-singlepropertysites", title: "ListingFlare vs SinglePropertySites.com", text: "How the two compare." },
+              { href: "/seller-net-sheet-calculator", title: "Seller Net Sheet Calculator", text: "Compare up to three offers and print what the seller keeps." },
               { href: "/free-real-estate-templates", title: "Free Real Estate Templates", text: "Listing presentation, open house and seller update templates." },
               { href: "/homes", title: "Homes for Sale by City", text: "Browse listings published on ListingFlare, city by city." },
             ]
@@ -1771,6 +1772,7 @@ function LandingPageInner({ posts, showHomesLink = false }: { posts: LatestPost[
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-1 text-sm text-gray-500">
             <Link href="/blog" className="inline-block py-2 underline underline-offset-2 transition-colors hover:text-gray-900">Blog</Link>
             <span>&middot;</span>
+            <Link href="/seller-net-sheet-calculator" className="inline-block py-2 underline underline-offset-2 transition-colors hover:text-gray-900">Net Sheet Calculator</Link>
             <Link href="/free-real-estate-templates" className="inline-block py-2 underline underline-offset-2 transition-colors hover:text-gray-900">Free Templates</Link>
             <span>&middot;</span>
             {showHomesLink && (
