@@ -37,6 +37,38 @@ export interface PropertyListing {
 const unsplash = (id: string, w = 3840, h = 2560) =>
   `https://images.unsplash.com/${id}?w=${w}&h=${h}&fit=crop&q=90&auto=format`;
 
+// Facts shown on the demo page. The demo's AI assistant reads the same object, so its answers match the page.
+export const demoFacts = {
+  property_subtype: "Single Family Residence",
+  architectural_style: "Contemporary",
+  stories: 2,
+  county: "Los Angeles",
+  subdivision: "Palisades Highlands",
+  parking_spaces: 3,
+  property_tax_annual: 35625,
+  hoa_required: true,
+  hoa_fee_monthly: 210,
+  heating_type: "Forced Air, Zoned",
+  cooling_type: "Central Air, Zoned",
+  water_source: "Public",
+  sewer_type: "Public Sewer",
+  roof_type: "Standing Seam Metal",
+  fireplace_count: 2,
+  laundry_location: "Laundry Room, Upper Level",
+  basement_type: "None",
+  appliances_included: [
+    "Gaggenau Refrigerator",
+    "Wolf Range",
+    "Miele Dishwasher",
+    "Sub-Zero Wine Fridge",
+    "Double Oven",
+    "Washer/Dryer",
+  ],
+  school_elementary: "Palisades Charter Elementary",
+  school_middle: "Paul Revere Middle School",
+  school_high: "Palisades Charter High School",
+};
+
 export const demoListing: PropertyListing = {
   address: {
     street: "1287 Chautauqua Blvd",

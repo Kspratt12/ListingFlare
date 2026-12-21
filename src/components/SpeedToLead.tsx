@@ -54,7 +54,7 @@ export default function SpeedToLead() {
         </div>
         <div className="mt-3 flex flex-1 flex-col justify-center">
           <p className="font-serif text-2xl font-bold text-gray-900 md:text-3xl">
-            Waiting for lead #1
+            No replies timed yet
           </p>
           <p className="mt-1 text-xs text-gray-500">
             Your average time to first reply will show up here.

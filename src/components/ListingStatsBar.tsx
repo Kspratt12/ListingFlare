@@ -1,5 +1,6 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { Clock, Eye, DollarSign } from "lucide-react";
 
 interface Props {
@@ -26,7 +27,12 @@ export default function ListingStatsBar({ price, sqft, viewCount, publishedAt, c
   const pricePerSqft = price > 0 && sqft > 0 ? Math.round(price / sqft) : null;
 
   const startIso = publishedAt || createdAt || null;
-  const dom = startIso ? daysBetween(startIso) : null;
+  // "Now" differs between the server (or build) and the browser, so counting days during the first
+  // render breaks hydration. Count after mount instead.
+  const [dom, setDom] = useState<number | null>(null);
+  useEffect(() => {
+    setDom(startIso ? daysBetween(startIso) : null);
+  }, [startIso]);
 
   const stats: Array<{ icon: React.ComponentType<{ className?: string }>; label: string; value: string }> = [];
 

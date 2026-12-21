@@ -1,6 +1,6 @@
 "use client";
 
-import { demoListing } from "@/lib/demo-data";
+import { demoListing, demoFacts } from "@/lib/demo-data";
 import Navbar from "@/components/Navbar";
 import HeroSlideshow from "@/components/HeroSlideshow";
 import PropertyDetails from "@/components/PropertyDetails";
@@ -84,7 +84,6 @@ export default function DemoPage() {
         price={demoListing.price}
         sqft={demoListing.sqft}
         viewCount={1247}
-        publishedAt="2026-02-14T12:00:00Z"
       />
       <PropertyDetails listing={demoListing} />
       <PhotoGallery photos={demoListing.photos} videos={demoListing.videos} />
@@ -92,38 +91,32 @@ export default function DemoPage() {
       <VirtualTourEmbed src="https://my.matterport.com/show?play=1&lang=en-US&m=d7Kai9ZKt4D&hl=0&ts=0&brand=0" />
 
       <PropertyAttributes
-        propertySubtype="Single Family Residence"
-        architecturalStyle="Contemporary"
+        propertySubtype={demoFacts.property_subtype}
+        architecturalStyle={demoFacts.architectural_style}
         yearBuilt={demoListing.yearBuilt}
-        stories={2}
+        stories={demoFacts.stories}
         lotSize={demoListing.lotSize}
-        county="Los Angeles"
-        subdivision="Palisades Highlands"
+        county={demoFacts.county}
+        subdivision={demoFacts.subdivision}
         mlsId="LA-2026-0048321"
         parcelNumber="4412-018-024"
-        parkingSpaces={3}
+        parkingSpaces={demoFacts.parking_spaces}
         sqft={demoListing.sqft}
         pricePerSqft={Math.round(demoListing.price / demoListing.sqft)}
-        propertyTaxAnnual={35625}
-        hoaRequired={false}
-        heatingType="Forced Air, Zoned"
-        coolingType="Central Air, Zoned"
-        waterSource="Public"
-        sewerType="Public Sewer"
-        roofType="Standing Seam Metal"
+        propertyTaxAnnual={demoFacts.property_tax_annual}
+        hoaRequired={demoFacts.hoa_required}
+        hoaFeeMonthly={demoFacts.hoa_fee_monthly}
+        heatingType={demoFacts.heating_type}
+        coolingType={demoFacts.cooling_type}
+        waterSource={demoFacts.water_source}
+        sewerType={demoFacts.sewer_type}
+        roofType={demoFacts.roof_type}
         constructionMaterial="Stucco, Stone"
         foundationType="Slab"
-        fireplaceCount={2}
-        laundryLocation="Laundry Room, Upper Level"
-        basementType="None"
-        appliances={[
-          "Gaggenau Refrigerator",
-          "Wolf Range",
-          "Miele Dishwasher",
-          "Sub-Zero Wine Fridge",
-          "Double Oven",
-          "Washer/Dryer",
-        ]}
+        fireplaceCount={demoFacts.fireplace_count}
+        laundryLocation={demoFacts.laundry_location}
+        basementType={demoFacts.basement_type}
+        appliances={demoFacts.appliances_included}
       />
 
       <PriceHistory
@@ -145,9 +138,9 @@ export default function DemoPage() {
         city={demoListing.address.city}
         state={demoListing.address.state}
         zip={demoListing.address.zip}
-        schoolElementary="Palisades Charter Elementary"
-        schoolMiddle="Paul Revere Middle School"
-        schoolHigh="Palisades Charter High School"
+        schoolElementary={demoFacts.school_elementary}
+        schoolMiddle={demoFacts.school_middle}
+        schoolHigh={demoFacts.school_high}
       />
 
       <ListingAlertSignup

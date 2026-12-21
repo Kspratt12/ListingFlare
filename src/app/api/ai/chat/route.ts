@@ -5,7 +5,7 @@ import { rateLimit, getClientIp } from "@/lib/rateLimit";
 import { createServerSupabaseClient } from "@/lib/supabase/server";
 import { AI_LISTING_COLUMNS, AI_LISTING_COLUMNS_BASE, type AiListingRow } from "@/lib/listingAiContext";
 import { runChat, type ChatBody } from "@/lib/chatRun";
-import { demoListing } from "@/lib/demo-data";
+import { demoListing, demoFacts } from "@/lib/demo-data";
 
 export const dynamic = "force-dynamic";
 
@@ -78,6 +78,7 @@ export async function POST(req: NextRequest) {
           lot_size: demoListing.lotSize,
           description: demoListing.description,
           features: demoListing.features,
+          ...demoFacts,
         },
         agent: { name: demoListing.agent.name, phone: demoListing.agent.phone },
       },
