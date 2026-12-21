@@ -42,7 +42,7 @@ const cases: Array<[string, string[], string[]]> = [
 for (const [slug, headings, faqs] of cases) {
   test(`${slug}: new sections present, FAQ entries are in the structured-data block, and the page stays indexable`, () => {
     const p = get(slug);
-    assert.equal(p.updated, "2026-11-13");
+    assert.ok(p.updated! >= "2026-11-13");
     assert.ok(!p.noindex);
     for (const h of headings) assert.ok(p.content.includes(`>${h}</h`), `heading: ${h}`);
     const qs = faqQuestions(p.content);

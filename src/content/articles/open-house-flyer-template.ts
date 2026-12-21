@@ -7,7 +7,7 @@ export const article: BlogPost = {
   description:
     "Three free open house flyer templates (Classic, Modern and Minimal), each as a printable PDF, fillable PDF and Word file, plus what to put on a flyer.",
   date: "2026-11-14",
-  updated: "2026-11-20",
+  updated: "2026-12-21",
   author: "ListingFlare Team",
   category: "Open Houses",
   keywords: [
@@ -28,6 +28,8 @@ export const article: BlogPost = {
 <p><em>Disclosure: we make ListingFlare, which includes an open house flyer generator, mentioned near the end. The template works on its own.</em></p>
 
 ${downloadBox("open-house-flyer-template")}
+
+<p>Not for an open house? We also have <a href="/blog/real-estate-flyer-templates">real estate flyer templates</a> for just listed, for sale, price improved and just sold.</p>
 
 <h2>What to Put on an Open House Flyer</h2>
 

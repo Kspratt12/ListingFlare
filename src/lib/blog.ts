@@ -82,6 +82,7 @@ import { article as sellerUpdateTemplate } from "@/content/articles/seller-updat
 import { article as leadFollowUpSequence } from "@/content/articles/real-estate-lead-follow-up-sequence";
 import { article as singlePropertyTemplate } from "@/content/articles/single-property-website-template";
 import { article as openHouseChecklist } from "@/content/articles/open-house-checklist";
+import { article as realEstateFlyerTemplates } from "@/content/articles/real-estate-flyer-templates";
 import { article as openHouseFlyerTemplate } from "@/content/articles/open-house-flyer-template";
 import { article as virtualOpenHouse } from "@/content/articles/virtual-open-house";
 import { article as buyerQuestionnaire } from "@/content/articles/real-estate-buyer-questionnaire";
@@ -178,6 +179,7 @@ const allPosts: BlogPost[] = [
   singlePropertyTemplate,
   openHouseChecklist,
   openHouseFlyerTemplate,
+  realEstateFlyerTemplates,
   virtualOpenHouse,
   buyerQuestionnaire,
   whatIsRealEstateIsa,

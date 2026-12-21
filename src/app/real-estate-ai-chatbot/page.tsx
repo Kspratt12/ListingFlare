@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import SeoLandingPage from "@/components/SeoLandingPage";
 
 export const metadata: Metadata = {
-  title: "AI for Real Estate Agents: Listing Chatbot",
+  title: "Real Estate AI Chatbot for Listing Agents",
   description:
-    "An AI chat assistant on every listing page answers buyer questions from your property details and collects contact info. See what it can and can\'t do.",
+    "A real estate AI chatbot for your listing pages. It answers buyer questions from the property details and captures the lead. See what it can and can\'t do.",
   alternates: {
     canonical: "https://www.listingflare.com/real-estate-ai-chatbot",
   },
@@ -12,17 +12,17 @@ export const metadata: Metadata = {
     type: "website",
     siteName: "ListingFlare",
     locale: "en_US",
-    title: "AI for Real Estate Agents: Listing Chatbot | ListingFlare",
+    title: "Real Estate AI Chatbot for Listing Agents | ListingFlare",
     description:
-      "An AI chat assistant on every listing page answers buyer questions from your property details and collects contact info. See what it can and can\'t do.",
+      "A real estate AI chatbot for your listing pages. It answers buyer questions from the property details and captures the lead. See what it can and can\'t do.",
     url: "https://www.listingflare.com/real-estate-ai-chatbot",
     images: [{ url: "https://www.listingflare.com/opengraph-image", width: 1200, height: 630, alt: "ListingFlare" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "AI for Real Estate Agents: Listing Chatbot | ListingFlare",
+    title: "Real Estate AI Chatbot for Listing Agents | ListingFlare",
     description:
-      "An AI chat assistant on every listing page answers buyer questions from your property details and collects contact info. See what it can and can\'t do.",
+      "A real estate AI chatbot for your listing pages. It answers buyer questions from the property details and captures the lead. See what it can and can\'t do.",
   },
 };
 
@@ -31,7 +31,7 @@ export default function Page() {
     <SeoLandingPage
       path="/real-estate-ai-chatbot"
       eyebrow="AI chat for listings"
-      h1="AI Chatbot for Real Estate Listings"
+      h1="Real Estate AI Chatbot for Your Listings"
       intro="Every ListingFlare listing page includes a chat assistant that answers buyer questions from the details you entered, collects their contact information, and points them to a showing. It works when you are in a meeting or asleep."
       highlights={[
         "Answers from your listing details: beds, baths, size, features, description",
@@ -43,21 +43,21 @@ export default function Page() {
       ]}
       sections={[
         {
-          heading: "What the assistant does",
+          heading: "What a real estate AI chatbot does on a listing",
           body: [
             "When a buyer asks about the home, the assistant replies in a few short sentences using the information in your listing: price, bedrooms, bathrooms, square footage, year built, lot size, description and features.",
             "If a buyer is interested, it invites them to book a showing with your scheduling link, or asks for their name and number so you can reach out. You see the lead and the conversation in your dashboard.",
           ],
         },
         {
-          heading: "Why listing-specific matters",
+          heading: "Listing chatbot or general website chatbot?",
           body: [
             "A generic website chatbot does not know the property. This one is given the listing it is sitting on, so answers can reference the actual kitchen, bedrooms or lot instead of generic phrases.",
             "The quality of its answers depends on the quality of your listing. The more complete the details and description, the better it performs.",
           ],
         },
       ]}
-      stepsHeading="How it works on your listing"
+      stepsHeading="How the AI chatbot works on your listing"
       steps={[
         { title: "You publish a listing with full details", text: "The assistant only knows what is in the listing, so add features and a good description." },
         { title: "A buyer asks a question", text: "They type into the chat on the listing page and get an answer in seconds." },
@@ -65,7 +65,7 @@ export default function Page() {
         { title: "You get the lead", text: "The buyer appears in your dashboard with the conversation, and your auto-reply can take it from there." },
       ]}
       limits={{
-        heading: "What the AI can and cannot do",
+        heading: "What the chatbot can and cannot do",
         items: [
           "It can answer questions about facts in the listing. It cannot know things you did not enter, such as HOA fees, school assignments or utility costs. In that case it offers to get the answer from you.",
           "It is not a substitute for you or for professional advice. It is not designed to negotiate, and it should not be relied on for legal, financial or fair housing guidance. Read its conversations, and treat anything it says as the listing details you entered, not as a commitment on your behalf.",

@@ -7,7 +7,7 @@ export const article: BlogPost = {
   description:
     "Learn the lead scoring criteria real estate agents need. Prioritize hot prospects, save time and follow up faster with a simple scoring system.",
   date: "2026-03-08",
-  updated: "2026-11-12",
+  updated: "2026-12-21",
   author: "ListingFlare Team",
   category: "Lead Management",
   keywords: [
@@ -176,7 +176,7 @@ export const article: BlogPost = {
 
 <p>Manually scoring every lead works when you're getting five inquiries a week. But when your marketing is working and leads are flowing in, you need technology to handle the scoring for you. Here's how modern tools help with <strong>real estate lead scoring</strong>:</p>
 
-<p><strong>CRM auto-scoring:</strong> Most real estate CRMs (Follow Up Boss, kvCORE, LionDesk) let you set up rules that automatically assign scores based on lead activity. For a detailed comparison of these platforms and other options, see our roundup of the <a href="/blog/best-lead-generation-tools-for-real-estate-agents">best lead generation tools for real estate agents</a>. When a lead opens an email, views a listing, or responds to a text, their score updates in real time.</p>
+<p><strong>CRM auto-scoring:</strong> Most real estate CRMs (Follow Up Boss, BoldTrail, Lofty) let you set up rules that automatically assign scores based on lead activity. For a detailed comparison of these platforms and other options, see our roundup of the <a href="/blog/best-lead-generation-tools-for-real-estate-agents">best lead generation tools for real estate agents</a>. When a lead opens an email, views a listing, or responds to a text, their score updates in real time.</p>
 
 <p><strong>AI chatbots that qualify leads before you even see them:</strong> This is where the biggest time savings happen. An AI chatbot on your property website can ask the right qualifying questions during a natural conversation: "What's your timeline for buying?" "Have you been pre-approved?" "What's prompting your move?" By the time you get the lead notification, the chatbot has already gathered the information you need to score that lead accurately.</p>
 

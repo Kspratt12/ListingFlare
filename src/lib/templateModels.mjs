@@ -63,6 +63,46 @@ export const openHouseSignIn = {
   ],
 }
 
+// The next three go on the table as they are: no instructions or template label where visitors read them.
+const SIGN_IN_CONSENT = "By signing in, I agree that the host may contact me about this property. Sharing your details is optional."
+
+export const openHouseSignInSimple = {
+  file: "open-house-sign-in-sheet-simple",
+  title: "Welcome! Please Sign In",
+  subtitle: "Thank you for visiting our open house.",
+  visitorFacing: true,
+  blocks: [
+    { t: "fields", rows: [["Property address"], ["Date", "Hosted by"]] },
+    { t: "table", cols: [["Name", 32], ["Phone", 26], ["Email", 42]], rows: 15, rowH: 11 },
+    { t: "note", text: SIGN_IN_CONSENT },
+  ],
+}
+
+export const openHouseSignInDetailed = {
+  file: "open-house-sign-in-sheet-detailed",
+  title: "Open House Guest Register",
+  subtitle: "Thank you for visiting. Please fill in what you are happy to share.",
+  visitorFacing: true,
+  blocks: [
+    { t: "fields", rows: [["Property address"], ["Date", "Hosted by"]] },
+    { t: "table", cols: [["Name", 22], ["Phone", 16], ["Email", 25], ["Agent? Y/N", 11], ["Heard about us", 14], ["Moving when?", 12]], rows: 16, rowH: 10.5 },
+    { t: "note", text: SIGN_IN_CONSENT },
+  ],
+}
+
+const visitorCard = [
+  { t: "h2", text: "Welcome! Please sign in" },
+  { t: "fields", rows: [["Name"], ["Phone", "Email"], ["Working with an agent? (Y/N)", "Heard about us from"], ["What did you like about the home?"]] },
+  { t: "note", text: SIGN_IN_CONSENT },
+]
+export const openHouseSignInCards = {
+  file: "open-house-sign-in-cards",
+  title: "Open House Sign-In Cards",
+  subtitle: "Three cards to a page. Cut along the dashed lines, so each visitor fills in a private card.",
+  // The first cut removes the title strip, which is for the agent, not visitors.
+  blocks: [{ t: "cut" }, ...visitorCard, { t: "cut" }, ...visitorCard, { t: "cut" }, ...visitorCard],
+}
+
 export const openHouseFlyer = {
   file: "open-house-flyer-template",
   title: "Open House Flyer",
@@ -392,4 +432,4 @@ export const leadFollowUpTracker = {
 
 
 /** Every template model by its id (the file name in public/downloads). */
-export const TEMPLATE_MODELS = Object.fromEntries([listingPresentation, openHouseSignIn, openHouseFlyer, buyerQuestionnaire, sellerUpdate, propertyWebsite, openHouseChecklist, marketingPlan, preListing, leadResponseScripts, listingFaqWorksheet, leadFollowUpTracker].map((m) => [m.file, m]))
+export const TEMPLATE_MODELS = Object.fromEntries([listingPresentation, openHouseSignIn, openHouseSignInSimple, openHouseSignInDetailed, openHouseSignInCards, openHouseFlyer, buyerQuestionnaire, sellerUpdate, propertyWebsite, openHouseChecklist, marketingPlan, preListing, leadResponseScripts, listingFaqWorksheet, leadFollowUpTracker].map((m) => [m.file, m]))

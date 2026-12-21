@@ -10,7 +10,7 @@ const path = "/free-real-estate-templates";
 export const metadata: Metadata = {
   title: "Free Real Estate Agent Templates (PDF, Word)",
   description:
-    "Free real estate agent templates: listing presentation, marketing plan, open house checklist and sign-in sheet, seller updates. PDF, fillable PDF and Word.",
+    "Free real estate agent templates: flyers, open house sign-in sheets, listing presentation, marketing plan and seller updates. PDF, fillable PDF and Word.",
   alternates: {
     canonical: `${baseUrl}${path}`,
   },
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     locale: "en_US",
     title: "Free Real Estate Agent Templates (PDF, Word) | ListingFlare",
     description:
-      "Free real estate agent templates: listing presentation, marketing plan, open house checklist and sign-in sheet, seller updates. PDF, fillable PDF and Word.",
+      "Free real estate agent templates: flyers, open house sign-in sheets, listing presentation, marketing plan and seller updates. PDF, fillable PDF and Word.",
     url: `${baseUrl}${path}`,
     images: [{ url: "https://www.listingflare.com/opengraph-image", width: 1200, height: 630, alt: "ListingFlare" }],
   },
@@ -28,7 +28,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Free Real Estate Agent Templates (PDF, Word) | ListingFlare",
     description:
-      "Free real estate agent templates: listing presentation, marketing plan, open house checklist and sign-in sheet, seller updates. PDF, fillable PDF and Word.",
+      "Free real estate agent templates: flyers, open house sign-in sheets, listing presentation, marketing plan and seller updates. PDF, fillable PDF and Word.",
   },
 };
 

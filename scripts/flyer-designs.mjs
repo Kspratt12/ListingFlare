@@ -5,9 +5,9 @@
 // Every design: page 1 is the flyer, page 2 is the same fill-in guidance and before-you-print list.
 // Fillable fields on dark backgrounds sit on white input boxes, because jsPDF writes no per-field text
 // colour (typed text is always black).
-import { FLYER_DESIGNS, FLYER_FOOTER, SAMPLE, buildFlyerPdf as buildFlyerPdfShared } from "../src/lib/flyerPdf.mjs"
+import { FLYER_DESIGNS, FLYER_FOOTER, FLYER_KINDS, SAMPLE, buildFlyerPdf as buildFlyerPdfShared } from "../src/lib/flyerPdf.mjs"
 
-export { FLYER_DESIGNS, FLYER_FOOTER, SAMPLE }
+export { FLYER_DESIGNS, FLYER_FOOTER, FLYER_KINDS, SAMPLE }
 export const buildFlyerPdf = (design, opts) => Buffer.from(buildFlyerPdfShared(design, opts))
 import {
   Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, BorderStyle,
@@ -63,34 +63,37 @@ const contactTable = (dark) => {
 }
 const spacerP = (after = 120) => new Paragraph({ spacing: { after }, children: [] })
 
-export function buildFlyerDocx(design) {
+export function buildFlyerDocx(design, kind = "open-house") {
+  const K = FLYER_KINDS[kind], original = kind === "open-house"
+  const hex = (c) => c.map((n) => n.toString(16).padStart(2, "0")).join("").toUpperCase()
+  HX.NAVY = K.theme ? hex(K.theme.band) : "0F172A" // read while the page is built below, before anything is awaited
   const kids = []
   if (design === "modern") {
     kids.push(table([TW], [new TableRow({ children: [cell([
-      p("OPEN HOUSE FLYER · EVENT AND PRICE", { bold: true, size: 14, color: HX.SOFT }),
-      p("OPEN HOUSE", { bold: true, size: 64, color: "FFFFFF" }, { spacing: { before: 60, after: 60 } }),
-      p("Change the headline if you like: Just Listed, Price Improved, Coming Soon.", { size: 15, color: "A0AAC0", italics: true }),
+      p(K.kicker.toUpperCase(), { bold: true, size: 14, color: HX.SOFT }),
+      p(K.headline.toUpperCase(), { bold: true, size: 64, color: "FFFFFF" }, { spacing: { before: 60, after: 60 } }),
+      ...(original ? [p("Change the headline if you like: Just Listed, Price Improved, Coming Soon.", { size: 15, color: "A0AAC0", italics: true })] : []),
     ], { shading: shade(HX.NAVY), margins: { top: 200, bottom: 120, left: 240, right: 240 } })] })]))
-    kids.push(navyLabelRow([["Date", 5120], ["Time", 5120]]))
+    kids.push(navyLabelRow([[K.a[0], 5120], [K.b[0], 5120]]))
     kids.push(new Paragraph({ border: { top: { style: BorderStyle.SINGLE, size: 24, color: HX.GOLD, space: 0 } }, spacing: { after: 120 }, children: [] }))
     kids.push(new Table({ width: { size: TW, type: WidthType.DXA }, columnWidths: [TW], rows: [photoRow(4600, [photoCell(4600, true)])] }))
     kids.push(spacerP(60))
     const labelled = (lab, w, size) => cell([p(lab.toUpperCase(), { bold: true, size: 14, color: "6E6E78" }), p(" ", { size })], { width: { size: w, type: WidthType.DXA }, borders: { ...noBorders, bottom: lineBorder } })
-    kids.push(table([3600, 400, 6240], [new TableRow({ children: [labelled("Price", 3600, 32), cell([p(" ")], { width: { size: 400, type: WidthType.DXA } }), labelled("Property address", 6240, 24)] })]))
+    kids.push(table([3600, 400, 6240], [new TableRow({ children: [labelled(K.price, 3600, 32), cell([p(" ")], { width: { size: 400, type: WidthType.DXA } }), labelled("Property address", 6240, 24)] })]))
     kids.push(spacerP(100))
     kids.push(tilesRow("tiles"))
-    kids.push(p("Highlights", { bold: true, size: 22 }, { spacing: { before: 200, after: 60 } }))
+    kids.push(p(K.list, { bold: true, size: 22 }, { spacing: { before: 200, after: 60 } }))
     kids.push(...bulletLines(4))
     kids.push(spacerP(160))
     kids.push(contactTable(true))
   } else if (design === "classic") {
     kids.push(table([2900, TW - 2900], [new TableRow({ children: [
-      cell([p("OPEN HOUSE", { bold: true, size: 30, color: "FFFFFF" })], { width: { size: 2900, type: WidthType.DXA }, shading: shade(HX.GOLD) }),
-      cell([p("Change the headline if you like: Just Listed, Price Improved.", { size: 15, color: "8C8C96", italics: true })], { width: { size: TW - 2900, type: WidthType.DXA } }),
+      cell([p(K.headline.toUpperCase(), { bold: true, size: 30, color: "FFFFFF" })], { width: { size: 2900, type: WidthType.DXA }, shading: shade(HX.GOLD) }),
+      cell([p(original ? "Change the headline if you like: Just Listed, Price Improved." : " ", { size: 15, color: "8C8C96", italics: true })], { width: { size: TW - 2900, type: WidthType.DXA } }),
     ] })]))
     kids.push(new Table({ width: { size: TW, type: WidthType.DXA }, columnWidths: [TW], rows: [photoRow(4300, [photoCell(4300, true)])] }))
-    kids.push(table([TW], [new TableRow({ children: [cell([p("OPEN HOUSE FLYER · EVENT AND PRICE", { bold: true, size: 13, color: HX.SOFT })], { shading: shade(HX.NAVY) })] })]))
-    kids.push(navyLabelRow([["Date", 3400], ["Time", 2800], ["Price", 4040]]))
+    kids.push(table([TW], [new TableRow({ children: [cell([p(K.kicker.toUpperCase(), { bold: true, size: 13, color: HX.SOFT })], { shading: shade(HX.NAVY) })] })]))
+    kids.push(navyLabelRow([[K.a[0], 3400], [K.b[0], 2800], [K.price, 4040]]))
     kids.push(navyLabelRow([["Address", TW]]))
     kids.push(new Table({ width: { size: TW, type: WidthType.DXA }, columnWidths: [3413, 3413, 3414], rows: [photoRow(1700, [photoCell(1700, false, 3413), photoCell(1700, false, 3413), photoCell(1700, false, 3414)])] }))
     kids.push(spacerP(100))
@@ -105,13 +108,13 @@ export function buildFlyerDocx(design) {
     kids.push(contactTable(true))
   } else {
     kids.push(new Table({ width: { size: TW, type: WidthType.DXA }, columnWidths: [TW], rows: [photoRow(4700, [photoCell(4700, true)])] }))
-    kids.push(p("OPEN HOUSE FLYER · EVENT AND PRICE", { bold: true, size: 14, color: HX.GOLD }, { alignment: AlignmentType.CENTER, spacing: { before: 240 } }))
-    kids.push(p("Open House", { bold: true, size: 52, font: "Georgia" }, { alignment: AlignmentType.CENTER, spacing: { before: 60, after: 120 } }))
+    kids.push(p(K.kicker.toUpperCase(), { bold: true, size: 14, color: HX.GOLD }, { alignment: AlignmentType.CENTER, spacing: { before: 240 } }))
+    kids.push(p(K.headline, { bold: true, size: 52, font: "Georgia" }, { alignment: AlignmentType.CENTER, spacing: { before: 60, after: 120 } }))
     kids.push(table([1300, 3700, 400, 1100, 3740], [new TableRow({ children: [
-      cell([p("DATE", { bold: true, size: 14, color: "6E6E78" })], { width: { size: 1300, type: WidthType.DXA } }),
+      cell([p(K.a[0].toUpperCase(), { bold: true, size: 14, color: "6E6E78" })], { width: { size: 1300, type: WidthType.DXA } }),
       cell([p(" ")], { width: { size: 3700, type: WidthType.DXA }, borders: { ...noBorders, bottom: lineBorder } }),
       cell([p(" ")], { width: { size: 400, type: WidthType.DXA } }),
-      cell([p("TIME", { bold: true, size: 14, color: "6E6E78" })], { width: { size: 1100, type: WidthType.DXA } }),
+      cell([p(K.b[0].toUpperCase(), { bold: true, size: 14, color: "6E6E78" })], { width: { size: 1100, type: WidthType.DXA } }),
       cell([p(" ")], { width: { size: 3740, type: WidthType.DXA }, borders: { ...noBorders, bottom: lineBorder } }),
     ] })]))
     kids.push(p("PROPERTY ADDRESS", { bold: true, size: 14, color: "6E6E78" }, { alignment: AlignmentType.CENTER, spacing: { before: 240 } }))
@@ -128,21 +131,21 @@ export function buildFlyerDocx(design) {
 
   // page 2 guidance
   kids.push(new Paragraph({ children: [new PageBreak()] }))
-  kids.push(p("OPEN HOUSE FLYER: HOW TO FILL IT IN", { bold: true, size: 34 }, { spacing: { after: 80 }, border: { bottom: { style: BorderStyle.SINGLE, size: 12, color: HX.GOLD, space: 4 } } }))
+  kids.push(p(`${K.name.toUpperCase()}: HOW TO FILL IT IN`, { bold: true, size: 34 }, { spacing: { after: 80 }, border: { bottom: { style: BorderStyle.SINGLE, size: 12, color: HX.GOLD, space: 4 } } }))
   const h = (t) => kids.push(p(t, { bold: true, size: 22 }, { spacing: { before: 200, after: 60 } }))
   const para = (t) => kids.push(p(t, { size: 19 }, { spacing: { after: 80 } }))
-  h("Event and price"); para("Use a short headline (Open House, Just Listed, Price Improved), the date and start/end time, the price and the key facts. Copy the price and facts from the MLS listing so the flyer and the listing match.")
+  h(K.guideHeading); para(K.guide)
   h("Photo"); para(design === "classic" ? "Use your strongest exterior photo across the top and three interior photos in the strip below it. Click each photo box and insert a picture." : "One strong exterior or living-room photo does more than several small ones. Click the photo box and insert a picture.")
   h("Highlights"); para("Three to five specific features that are true for this home. Describe the property, not the people who might live there.")
   h("QR code and contact details"); para("Generate a QR code for the listing link (or your sign-in page), place it in the white square, and test it with a phone before printing. Add your name, brokerage, phone, email, license number and any disclosures your brokerage or state requires.")
   h("Before you print")
-  for (const item of ["Date, time, address, price and facts match the MLS listing", "Wording follows your brokerage's advertising and fair housing rules", "QR code scanned with a phone and opens the right page", "Printed one copy and read it start to finish"]) {
+  for (const item of [original ? "Date, time, address, price and facts match the MLS listing" : "Address, price and facts match the MLS listing", "Wording follows your brokerage's advertising and fair housing rules", "QR code scanned with a phone and opens the right page", "Printed one copy and read it start to finish"]) {
     kids.push(new Paragraph({ spacing: { after: 40 }, indent: { left: 360, hanging: 360 }, children: [run("☐\t", { size: 19 }), run(item, { size: 19 })] }))
   }
   kids.push(p("ListingFlare members can also build a flyer from a saved listing, using its own photos, facts and a QR code, in three layouts.", { size: 17, italics: true, color: "6E6E78" }, { spacing: { before: 200 } }))
 
   const doc = new Document({
-    creator: "ListingFlare", title: `Open House Flyer (${design[0].toUpperCase()}${design.slice(1)})`, description: "Free template from ListingFlare",
+    creator: "ListingFlare", title: original ? `Open House Flyer (${design[0].toUpperCase()}${design.slice(1)})` : K.name, description: "Free template from ListingFlare",
     sections: [{
       properties: { page: { size: { width: 12240, height: 15840 }, margin: { top: 700, right: 1000, bottom: 800, left: 1000 } } },
       footers: { default: new Footer({ children: [new Paragraph({ alignment: AlignmentType.CENTER, children: [

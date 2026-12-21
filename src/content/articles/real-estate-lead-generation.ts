@@ -7,7 +7,7 @@ export const article: BlogPost = {
   description:
     "Real estate lead generation guide with 15 strategies for agents, from digital marketing and listing websites to referral systems and follow-up.",
   date: "2026-03-21",
-  updated: "2026-11-12",
+  updated: "2026-12-21",
   author: "ListingFlare Team",
   category: "Lead Generation",
   keywords: [
@@ -357,7 +357,7 @@ export const article: BlogPost = {
 <li><strong>Lifetime value (LTV)</strong> - The average revenue from a client over their lifetime, including repeat transactions and referrals. Most agents find their LTV is 2.5 to 3 times their initial commission</li>
 </ul>
 
-<p>Use a CRM like Follow Up Boss, LionDesk, or kvCORE to track lead sources, tag every contact, and monitor your pipeline. When you can see that Google Ads leads convert at 4 percent and Zillow leads convert at 1.5 percent, the decision about where to spend your next dollar becomes obvious.</p>
+<p>Use a CRM like Follow Up Boss, Wise Agent, or BoldTrail (formerly kvCORE) to track lead sources, tag every contact, and monitor your pipeline. When you can see that Google Ads leads convert at 4 percent and Zillow leads convert at 1.5 percent, the decision about where to spend your next dollar becomes obvious.</p>
 
 <h2>The Real Estate Lead Generation Action Plan</h2>
 
@@ -439,7 +439,7 @@ export const article: BlogPost = {
 <p>Both can work, but generating your own leads is more sustainable and profitable long-term. Zillow leads are shared among multiple agents, cost $20 to $500 each, and convert at under 2 percent in most markets. Your own leads from Google Ads, SEO, single-property websites, and referrals are exclusive to you, cost less over time, and convert at higher rates because there is no competition. If you use Zillow, treat it as one channel among many, not your entire strategy. Read our full analysis on <a href="/blog/how-to-stop-losing-leads-to-zillow">how to stop losing leads to Zillow</a>.</p>
 
 <h3>What CRM should real estate agents use for lead management?</h3>
-<p>The best CRM depends on your team size and budget. Follow Up Boss is the top choice for mid-to-large teams with its speed-to-lead features. LionDesk is excellent for solo agents with its built-in texting and video messaging. kvCORE is ideal if you want an all-in-one platform with a website, CRM, and lead generation tools. The most important factor is not which CRM you choose. It is that you actually use it consistently to track, tag, and follow up with every lead.</p>
+<p>The best CRM depends on your team size and budget. Follow Up Boss is the top choice for mid-to-large teams with its speed-to-lead features. Wise Agent is a lower-cost option for solo agents. BoldTrail (formerly kvCORE) is ideal if you want an all-in-one platform with a website, CRM, and lead generation tools. The most important factor is not which CRM you choose. It is that you actually use it consistently to track, tag, and follow up with every lead.</p>
 </div>
 `,
 };

@@ -457,7 +457,7 @@ export const article: BlogPost = {
 <p>A lead is not a sale, and most leads do not close. If one extra sale in a year came from a captured inquiry, a 2.5% commission on a $400,000 home is $10,000 before your split and costs, which would cover the plan&rsquo;s $1,800 a year; but that is a what-if, not an expected result, and nothing guarantees an extra sale. Compare the price against how many inquiries you actually handle.</p>
 
 <h3>Do any of these platforms integrate with my CRM?</h3>
-<p>ListingFlare sends lead notifications via email and provides a dashboard for exporting leads. Rela and CribFlyer offer basic integration options on higher-tier plans. None are full CRM platforms - most agents export leads into their primary CRM (Follow Up Boss, KVCore, LionDesk, etc.) for long-term nurturing.</p>
+<p>ListingFlare sends lead notifications via email and provides a dashboard for exporting leads. Rela and CribFlyer offer basic integration options on higher-tier plans. None are full CRM platforms - most agents export leads into their primary CRM (Follow Up Boss, BoldTrail, Wise Agent, etc.) for long-term nurturing.</p>
 
 <h3>How do single property websites help with listing presentations?</h3>
 <p>Showing a seller that you will create a dedicated website with AI-powered buyer engagement signals that you take marketing seriously. Pull up a live ListingFlare page during the presentation and let the seller interact with the chatbot - the contrast with a generic Zillow listing is immediately obvious.</p>

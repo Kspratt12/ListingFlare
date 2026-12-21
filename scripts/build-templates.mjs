@@ -18,7 +18,7 @@ import fs from "node:fs"
 import path from "node:path"
 import { fileURLToPath } from "node:url"
 import JSZip from "jszip"
-import { FLYER_DESIGNS, buildFlyerDocx, buildFlyerPdf } from "./flyer-designs.mjs"
+import { FLYER_DESIGNS, FLYER_KINDS, buildFlyerDocx, buildFlyerPdf } from "./flyer-designs.mjs"
 import * as T from "../src/lib/templatePdf.mjs"
 import {
   Document, Packer, Paragraph, TextRun, Table, TableRow, TableCell, WidthType, BorderStyle,
@@ -29,7 +29,7 @@ const OUT = process.env.OUT_DIR || path.join(path.dirname(fileURLToPath(import.m
 fs.mkdirSync(OUT, { recursive: true })
 
 // Template content and the PDF builder live in src/lib/templatePdf.mjs (shared with the blog customizer).
-const { FOOTER, listingPresentation, openHouseSignIn, openHouseFlyer, buyerQuestionnaire, sellerUpdate, propertyWebsite, openHouseChecklist, marketingPlan, preListing, leadResponseScripts, listingFaqWorksheet, leadFollowUpTracker } = T
+const { FOOTER, listingPresentation, openHouseSignIn, openHouseSignInSimple, openHouseSignInDetailed, openHouseSignInCards, openHouseFlyer, buyerQuestionnaire, sellerUpdate, propertyWebsite, openHouseChecklist, marketingPlan, preListing, leadResponseScripts, listingFaqWorksheet, leadFollowUpTracker } = T
 const buildPdf = (model, opts) => Buffer.from(T.buildTemplatePdf(model, opts))
 
 // ───────────────────────── DOCX ─────────────────────────
@@ -97,12 +97,14 @@ function buildDocx(model) {
         borders: { top: gridBorder, bottom: gridBorder, left: gridBorder, right: gridBorder },
         children: [new Paragraph({ children: [run(c[0], { bold: true, size: 17 })] })],
       })) })
-      const body = Array.from({ length: b.rows }, () => new TableRow({ cantSplit: true, height: { value: 400, rule: "atLeast" }, children: widths.map((w) => new TableCell({
+      const body = Array.from({ length: b.rows }, () => new TableRow({ cantSplit: true, height: { value: b.rowH ? Math.round(b.rowH * 56.7) : 400, rule: "atLeast" }, children: widths.map((w) => new TableCell({
         width: { size: w, type: WidthType.DXA }, borders: { top: gridBorder, bottom: gridBorder, left: gridBorder, right: gridBorder },
         children: [new Paragraph({ children: [run(" ", { size: 19 })] })],
       })) }))
       kids.push(new Table({ width: { size: TW, type: WidthType.DXA }, columnWidths: widths, rows: [head, ...body] }))
       kids.push(new Paragraph({ spacing: { after: 60 }, children: [] }))
+    } else if (b.t === "cut") {
+      kids.push(new Paragraph({ spacing: { before: 160, after: 160 }, border: { bottom: { style: BorderStyle.DASHED, size: 6, color: "999999", space: 1 } }, children: [] }))
     } else if (b.t === "pagebreak") {
       kids.push(new Paragraph({ children: [new PageBreak()] }))
     }
@@ -214,7 +216,7 @@ for (const model of [listingPresentation, sellerUpdate, propertyWebsite, marketi
 write(`${openHouseSignIn.file}.pdf`, buildPdf(openHouseSignIn))
 write(`${openHouseSignIn.file}.docx`, await buildDocx(openHouseSignIn))
 // Checklists are printed and ticked by hand, so they have no fillable version.
-for (const model of [openHouseChecklist, preListing]) {
+for (const model of [openHouseChecklist, preListing, openHouseSignInSimple, openHouseSignInDetailed, openHouseSignInCards]) {
   write(`${model.file}.pdf`, buildPdf(model))
   write(`${model.file}.docx`, await buildDocx(model))
 }
@@ -226,6 +228,13 @@ for (const design of FLYER_DESIGNS) {
   write(`${base}.pdf`, buildFlyerPdf(design))
   write(`${base}-fillable.pdf`, buildFlyerPdf(design, { fillable: true }))
   write(`${base}.docx`, await buildFlyerDocx(design))
+}
+// Just listed, for sale, price improved and just sold flyers: one design each.
+for (const [kind, k] of Object.entries(FLYER_KINDS)) {
+  if (kind === "open-house") continue
+  write(`${kind}-flyer-template.pdf`, buildFlyerPdf(k.design, { kind }))
+  write(`${kind}-flyer-template-fillable.pdf`, buildFlyerPdf(k.design, { kind, fillable: true }))
+  write(`${kind}-flyer-template.docx`, await buildFlyerDocx(k.design, kind))
 }
 write(`${openHouseSignIn.file}.xlsx`, await buildSignInXlsx())
 

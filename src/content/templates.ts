@@ -26,6 +26,8 @@ export interface Template {
    * sample text and original illustrations; the downloads themselves are blank.
    */
   designs?: TemplateDesign[];
+  /** Set to false to hide the in-browser customizer (it only builds the open house flyer). */
+  customizer?: boolean;
   /** Page 1 of the blank PDF, rendered to public/templates (826x1069), shown beside the downloads. */
   preview?: { src: string; alt: string; width: number; height: number };
 }
@@ -42,6 +44,8 @@ const fillable = (id: string) => ({ label: "Fillable PDF", href: `/downloads/${i
 const word = (id: string) => ({ label: "Word", href: `/downloads/${id}.docx`, note: "Edit on your computer" });
 // The Modern flyer design keeps the original file names, so links shared before the gallery keep working.
 const FLYER_MODERN_FILES = [pdf("open-house-flyer-template"), fillable("open-house-flyer-template"), word("open-house-flyer-template")];
+
+const JUST_LISTED_FILES = [pdf("just-listed-flyer-template"), fillable("just-listed-flyer-template"), word("just-listed-flyer-template")];
 
 export const TEMPLATES: Template[] = [
   {
@@ -111,6 +115,78 @@ export const TEMPLATES: Template[] = [
       { label: "PDF", href: "/downloads/open-house-sign-in-sheet-template.pdf", note: "Print and keep at the door" },
       { label: "Word", href: "/downloads/open-house-sign-in-sheet-template.docx", note: "Edit the wording first" },
       { label: "Excel / Google Sheets", href: "/downloads/open-house-sign-in-sheet-template.xlsx", note: "Type into it, or import it into Google Sheets" },
+    ],
+  },
+  {
+    id: "open-house-sign-in-sheet-simple",
+    title: "Simple open house sign-in sheet",
+    description: "Name, phone and email with large rows for handwriting. Ready to print, with a short consent line at the bottom.",
+    guideHref: "/blog/open-house-sign-in-sheet-template",
+    guideLabel: "Compare all four sign-in sheets",
+    preview: { src: "/templates/open-house-sign-in-sheet-simple-preview.jpg", alt: "Simple open house sign-in sheet: a Welcome, Please Sign In header, property address, date and host lines, and a large-row table for name, phone and email", width: 826, height: 1069 },
+    files: [
+      { label: "PDF", href: "/downloads/open-house-sign-in-sheet-simple.pdf", note: "Print it and put it on the table" },
+      word("open-house-sign-in-sheet-simple"),
+    ],
+  },
+  {
+    id: "open-house-sign-in-sheet-detailed",
+    title: "Detailed open house guest register",
+    description: "Adds three columns that help with follow-up: whether the visitor has an agent, how they heard about the open house and when they plan to move.",
+    guideHref: "/blog/open-house-sign-in-sheet-template",
+    guideLabel: "Compare all four sign-in sheets",
+    preview: { src: "/templates/open-house-sign-in-sheet-detailed-preview.jpg", alt: "Open house guest register: header, property address, date and host lines, and a table for name, phone, email, agent, heard about us and moving when", width: 826, height: 1069 },
+    files: [
+      { label: "PDF", href: "/downloads/open-house-sign-in-sheet-detailed.pdf", note: "Print it and put it on the table" },
+      word("open-house-sign-in-sheet-detailed"),
+    ],
+  },
+  {
+    id: "open-house-sign-in-cards",
+    title: "Open house sign-in cards",
+    description: "Three cards to a page. Each visitor fills in their own card, so nobody reads anyone else's details.",
+    guideHref: "/blog/open-house-sign-in-sheet-template",
+    guideLabel: "Compare all four sign-in sheets",
+    preview: { src: "/templates/open-house-sign-in-cards-preview.jpg", alt: "Open house sign-in cards: three cards on one page with dashed cut lines, each with name, phone, email, agent, how they heard and what they liked", width: 826, height: 1069 },
+    files: [
+      { label: "PDF", href: "/downloads/open-house-sign-in-cards.pdf", note: "Print, cut and hand out" },
+      word("open-house-sign-in-cards"),
+    ],
+  },
+  {
+    id: "real-estate-flyer-templates",
+    title: "Real estate flyer templates",
+    description:
+      "Four flyers: just listed, home for sale, price improved and just sold. Fill in the details, add your photo and print.",
+    guideHref: "/blog/real-estate-flyer-templates",
+    guideLabel: "What to put on each flyer",
+    files: JUST_LISTED_FILES,
+    customizer: false,
+    designs: [
+      {
+        name: "Just Listed",
+        blurb: "Navy headline band, one large photo, price, four fact tiles and highlights.",
+        files: JUST_LISTED_FILES,
+        preview: { src: "/templates/just-listed-flyer-preview.jpg", alt: "Just Listed flyer sample: navy headline band with showing details and MLS number, house photo, price, address, home facts, highlights and agent contact bar with a QR code", width: 826, height: 1069 },
+      },
+      {
+        name: "Home for Sale",
+        blurb: "A full-width photo, three smaller photos, a description and highlights.",
+        files: [pdf("for-sale-flyer-template"), fillable("for-sale-flyer-template"), word("for-sale-flyer-template")],
+        preview: { src: "/templates/for-sale-flyer-preview.jpg", alt: "Home for Sale flyer sample: large house photo with a gold banner, green details band with price and address, three room photos, facts, description and highlights", width: 826, height: 1069 },
+      },
+      {
+        name: "Price Improved",
+        blurb: "Plain white layout that puts the new price and one line of text in front.",
+        files: [pdf("price-improved-flyer-template"), fillable("price-improved-flyer-template"), word("price-improved-flyer-template")],
+        preview: { src: "/templates/price-improved-flyer-preview.jpg", alt: "Price Improved flyer sample: house photo, centered headline, showing details, address, new price, home facts and a short message", width: 826, height: 1069 },
+      },
+      {
+        name: "Just Sold",
+        blurb: "Burgundy headline band with the closing date, for neighbors who may sell next.",
+        files: [pdf("just-sold-flyer-template"), fillable("just-sold-flyer-template"), word("just-sold-flyer-template")],
+        preview: { src: "/templates/just-sold-flyer-preview.jpg", alt: "Just Sold flyer sample: burgundy headline band with closing date, house photo, sold price, address, home facts and a note to neighbors", width: 826, height: 1069 },
+      },
     ],
   },
   {
@@ -299,8 +375,8 @@ export function downloadBox(id: string): string {
       open +
       header +
       detailsStrip(all).replace("Free download,", "Free downloads,") +
-      '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;">' + t.designs.map(designCard).join("") + "</div>" +
-      '<div data-template-customizer="' + t.id + '" data-kind="flyer" style="min-height:48px;"></div>' +
+      '<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(' + (t.designs.length === 4 ? 240 : 190) + 'px,1fr));gap:14px;">' + t.designs.map(designCard).join("") + "</div>" +
+      (t.customizer === false ? "" : '<div data-template-customizer="' + t.id + '" data-kind="flyer" style="min-height:48px;"></div>') +
       '<div style="margin-top:12px;font-size:12px;color:#6b7280;">Previews show fictional sample text and illustrations, not a real property or agent. The downloads are blank, ready for your own details and photos.</div>' +
       (hasFillable ? FILLABLE_NOTE : "") +
       GENERAL_NOTE +

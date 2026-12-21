@@ -75,7 +75,7 @@ export function buildTemplatePdf(model, { fillable = false, theme = null, title 
   doc.setFillColor(...th.band); doc.rect(0, 0, W, bandH, "F")
   if (th.accent) { doc.setFillColor(...th.accent); doc.rect(0, bandH, W, 1.4, "F") }
   doc.setFont("helvetica", "bold"); doc.setFontSize(6.5); doc.setTextColor(...th.label)
-  doc.text("FREE TEMPLATE  ·  LISTINGFLARE", M, 9, { charSpace: 0.3 })
+  if (!model.visitorFacing) doc.text("FREE TEMPLATE  ·  LISTINGFLARE", M, 9, { charSpace: 0.3 })
   doc.setFontSize(20); doc.setTextColor(...th.title)
   doc.text(doc.splitTextToSize(shownTitle, CW)[0], M, 18)
   doc.setFont("helvetica", "normal"); doc.setFontSize(9); doc.setTextColor(...th.subtitle)
@@ -147,15 +147,18 @@ export function buildTemplatePdf(model, { fillable = false, theme = null, title 
         })
         y += 7
       }
-      ensure(7 + 8 * 2); header()
+      const rowH = b.rowH || 8
+      ensure(7 + rowH * 2); header()
       for (let r = 0; r < b.rows; r++) {
-        if (y + 8 > H - FOOT) { doc.addPage(); y = M; header() }
+        if (y + rowH > H - FOOT) { doc.addPage(); y = M; header() }
         let x = M
         doc.setDrawColor(190, 190, 200); doc.setLineWidth(0.25)
-        widths.forEach((w, ci) => { doc.rect(x, y, w, 8); addField(x + 0.4, y + 0.4, w - 0.8, 7.2, `r${r + 1}_${b.cols[ci][0].replace(/[^A-Za-z0-9]+/g, "_").slice(0, 16)}`); x += w })
-        y += 8
+        widths.forEach((w, ci) => { doc.rect(x, y, w, rowH); addField(x + 0.4, y + 0.4, w - 0.8, rowH - 0.8, `r${r + 1}_${b.cols[ci][0].replace(/[^A-Za-z0-9]+/g, "_").slice(0, 16)}`); x += w })
+        y += rowH
       }
-      y += 3
+      y += b.rowH ? 5 : 3
+    } else if (b.t === "cut") {
+      y += 6; doc.setDrawColor(150, 150, 160); doc.setLineWidth(0.3); doc.setLineDashPattern([2, 2], 0); doc.line(0, y, W, y); doc.setLineDashPattern([], 0); y += 9
     } else if (b.t === "pagebreak") {
       doc.addPage(); y = M
     }

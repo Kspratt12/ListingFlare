@@ -7,7 +7,7 @@ export const article: BlogPost = {
   description:
     "The 12 best lead generation methods for realtors, compared by cost, speed to results and effort, so you can choose what fits your pipeline and budget.",
   date: "2026-03-21",
-  updated: "2026-11-12",
+  updated: "2026-12-21",
   author: "ListingFlare Team",
   category: "Lead Generation",
   keywords: [
@@ -570,7 +570,7 @@ export const article: BlogPost = {
 <p>The best free lead generation methods for new realtors are hosting open houses (for your listings or other agents' listings), setting up and optimizing your Google Business Profile, prospecting expired listings and FSBOs daily, posting consistently on social media, and asking everyone in your sphere of influence for referrals. These methods require time and effort instead of money but can generate a full pipeline within 3 to 6 months of consistent execution.</p>
 
 <h3>What CRM do top realtors use for lead management?</h3>
-<p>The most popular CRMs among top-producing realtors are Follow Up Boss (best for teams, $69+ per month), LionDesk (best for solo agents, $25+ per month), and kvCORE (best all-in-one solution with website and lead gen built in). The CRM itself matters less than using it consistently by tracking every lead source, setting follow-up reminders, and running automated nurture sequences. Pick one and commit to it.</p>
+<p>The most popular CRMs among top-producing realtors are Follow Up Boss (best for teams, $69+ per month), Wise Agent (a lower-cost pick for solo agents, $49+ per month), and BoldTrail, formerly kvCORE (best all-in-one solution with website and lead gen built in). The CRM itself matters less than using it consistently by tracking every lead source, setting follow-up reminders, and running automated nurture sequences. Pick one and commit to it.</p>
 
 <h3>How long does it take for lead generation to produce results?</h3>
 <p>It depends on the method. Google Ads and Facebook Ads can produce leads within 24 to 48 hours. Open houses and FSBO prospecting generate contacts immediately. Google Business Profile and SEO take 3 to 6 months to gain traction. Geographic farming and content marketing take 6 to 12 months to mature. The smartest approach is running immediate-result methods (ads, open houses, prospecting) while simultaneously building long-term assets (SEO, content, farming) that compound over time.</p>
