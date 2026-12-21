@@ -2,11 +2,11 @@ import { BlogPost } from "@/lib/blog";
 
 export const article: BlogPost = {
   slug: "follow-up-boss-alternatives",
-  title: "9 Best Follow Up Boss Alternatives in 2027 (Compared)",
+  title: "8 Best Follow Up Boss Alternatives in 2027 (Compared)",
   description:
-    "Looking for a Follow Up Boss alternative? Compare 9 real estate CRMs, including Lofty, Sierra Interactive and kvCORE, on features and who each one fits.",
+    "Compare 8 Follow Up Boss alternatives, including Lofty, Sierra Interactive and BoldTrail (kvCORE), on features and who each one fits.",
   date: "2026-03-28",
-  updated: "2026-11-13",
+  updated: "2026-12-21",
   author: "ListingFlare Team",
   category: "Lead Generation",
   keywords: [
@@ -25,11 +25,23 @@ export const article: BlogPost = {
   coverImageAlt:
     "Two real estate professionals shaking hands after closing a deal, representing a CRM built around follow-up and conversions",
   content: `
+<p>The best Follow Up Boss alternative depends on what you want to change:</p>
+
+<ul>
+<li><strong>Lower cost:</strong> Wise Agent, or HubSpot's free tier if you can set it up yourself.</li>
+<li><strong>CRM, website and AI in one place:</strong> Lofty or Real Geeks.</li>
+<li><strong>A better website tied to the CRM:</strong> Sierra Interactive.</li>
+<li><strong>A platform for a whole brokerage:</strong> BoldTrail (formerly kvCORE) or CINC.</li>
+<li><strong>MLS data feeding the CRM:</strong> Top Producer.</li>
+</ul>
+
+<p><em>Disclosure: we make ListingFlare, which is not a CRM. It appears near the end as something to use next to one. Prices below are starting points that change, so confirm them with each vendor.</em></p>
+
 <p>Follow Up Boss is one of the most widely used CRMs in real estate. It has earned that reputation through strong integrations, reliable lead routing, and a platform that teams of all sizes can grow into. But popularity does not mean it is the right fit for every agent or every budget.</p>
 
 <p>Maybe you are a solo agent paying $69 per month for features designed for 20-person teams. Maybe you are on a team where the FUB bill has crept past $800 per month and leadership is asking if there is something better. Or maybe you have realized that your CRM handles lead management just fine - but does absolutely nothing to help you market your actual listings.</p>
 
-<p>Whatever brought you here, this guide covers the nine best Follow Up Boss alternatives in 2027, compares them honestly on pricing and features, and addresses the one massive gap that FUB and every other CRM on this list leaves wide open.</p>
+<p>Whatever brought you here, this guide covers the eight best Follow Up Boss alternatives in 2027, compares them honestly on pricing and features, and addresses the one massive gap that FUB and every other CRM on this list leaves wide open.</p>
 
 <h2>Why Agents Are Looking for Follow Up Boss Alternatives</h2>
 
@@ -91,9 +103,9 @@ export const article: BlogPost = {
 
 <p>Zillow completed its acquisition of Follow Up Boss on December 8, 2023, according to Zillow&rsquo;s SEC filings, with a reported purchase price of roughly $400 million in cash plus up to $100 million in performance-based payments (see <a href="https://housingwire.com/articles/zillow-acquires-crm-platform-follow-up-boss" target="_blank" rel="noopener noreferrer">HousingWire&rsquo;s report on the deal</a>). That does not make Follow Up Boss a bad CRM, and many agents use it happily. But if one reason you are looking at alternatives is to depend less on Zillow for your listing leads, it is a fair thing to know while you compare tools. Our guide on <a href="/blog/how-to-stop-losing-leads-to-zillow">how to stop losing leads to Zillow</a> covers the other side of that decision.</p>
 
-<h2>The 9 Best Follow Up Boss Alternatives</h2>
+<h2>The 8 Best Follow Up Boss Alternatives</h2>
 
-<p>Here are the nine platforms worth evaluating, with honest assessments of where each one beats FUB and where FUB still wins.</p>
+<p>Here are the eight platforms worth evaluating, with honest assessments of where each one beats FUB and where FUB still wins.</p>
 
 <h3>1. Lofty (Formerly Chime) - Best All-in-One for AI-Forward Teams</h3>
 
@@ -165,20 +177,20 @@ export const article: BlogPost = {
 
 <p><strong>Best for:</strong> Agents and teams that need a new website and CRM at the same time and want them to work together natively.</p>
 
-<h3>3. kvCORE (Inside Real Estate) - Best Enterprise All-in-One</h3>
+<h3>3. BoldTrail (Formerly kvCORE) - Best Enterprise All-in-One</h3>
 
 <p><strong>Price:</strong> $700-2,800/month depending on team size and features</p>
 
-<p>kvCORE is the enterprise solution in this space. It tries to be everything - CRM, website, lead generation, marketing automation, transaction management, and reporting - all in one platform. For large teams and brokerages, this breadth is the appeal. You get one vendor, one login, one support team.</p>
+<p>Inside Real Estate <a href="https://www.inman.com/2024/06/20/inside-real-estate-folds-kvcore-as-part-of-major-rebrand-as-boldtrail/" target="_blank" rel="noopener noreferrer">renamed kvCORE to BoldTrail in 2024</a>, so you may see both names. It is the enterprise solution in this space. It tries to be everything - CRM, website, lead generation, marketing automation, transaction management, and reporting - all in one platform. For large teams and brokerages, this breadth is the appeal. You get one vendor, one login, one support team.</p>
 
-<p>The platform is powerful but dense. There are features most teams never discover because the interface has so many layers. When it works, it works well. The lead engine generates leads through your kvCORE website, the CRM routes them to agents, the behavioral automation sends targeted content, and the reporting shows the entire pipeline.</p>
+<p>The platform is powerful but dense. There are features most teams never discover because the interface has so many layers. When it works, it works well. The lead engine generates leads through your BoldTrail website, the CRM routes them to agents, the behavioral automation sends targeted content, and the reporting shows the entire pipeline.</p>
 
 <div class="pros-cons">
 <div class="pros-card">
 <p>Pros</p>
 <ul>
 <li>Most comprehensive feature set of any platform on this list</li>
-<li>Built-in lead generation through the kvCORE website</li>
+<li>Built-in lead generation through the BoldTrail website</li>
 <li>Behavioral automation sends content based on lead activity</li>
 <li>Enterprise-grade reporting for brokerages</li>
 </ul>
@@ -196,7 +208,7 @@ export const article: BlogPost = {
 
 <p><strong>What it does better than FUB:</strong> Sheer breadth. Everything lives in one place - CRM, website, marketing, transactions. No juggling multiple platforms.</p>
 
-<p><strong>What FUB does better:</strong> Price, simplicity, and user experience. FUB does fewer things but does them better. kvCORE tries to do everything and sometimes feels like it does none of them perfectly.</p>
+<p><strong>What FUB does better:</strong> Price, simplicity, and user experience. FUB does fewer things but does them better. BoldTrail tries to do everything and sometimes feels like it does none of them perfectly.</p>
 
 <p><strong>Best for:</strong> Large teams (15+) and brokerages that want a single platform and have the budget and admin resources to manage it.</p>
 
@@ -252,7 +264,7 @@ export const article: BlogPost = {
 <li>Geek AI chatbot engages and qualifies leads automatically</li>
 <li>IDX website included in the package</li>
 <li>Property alerts keep leads engaged over time</li>
-<li>Good value for what you get compared to Lofty or kvCORE</li>
+<li>Good value for what you get compared to Lofty or BoldTrail</li>
 </ul>
 </div>
 <div class="cons-card">
@@ -342,42 +354,7 @@ export const article: BlogPost = {
 
 <p><strong>Best for:</strong> Solo agents or small teams that want their CRM automatically populated from MLS data without manual data entry.</p>
 
-<h3>8. LionDesk - Best for Budget-Conscious Agents Who Want Video</h3>
-
-<p><strong>Price:</strong> $25-83/month depending on plan</p>
-
-<p>LionDesk is one of the most affordable CRMs on this list, and it comes with a feature most competitors do not offer - video messaging. You can record and send video texts and video emails directly from the CRM. In a business built on personal relationships, showing your face in a follow-up message instead of sending plain text can make a real difference.</p>
-
-<p>The CRM handles the basics well. Contact management, drip campaigns, task tracking, and lead import from major sources all work as expected. The AI lead follow-up feature (Gabby) can handle initial text conversations with new leads. It is not as sophisticated as Lofty or Real Geeks AI, but at this price point, it is a solid addition.</p>
-
-<div class="pros-cons">
-<div class="pros-card">
-<p>Pros</p>
-<ul>
-<li>Starting at $25/month - one of the cheapest real estate CRMs available</li>
-<li>Video texting and video email built into the platform</li>
-<li>AI assistant (Gabby) handles initial lead conversations</li>
-<li>Simple interface that does not require training</li>
-</ul>
-</div>
-<div class="cons-card">
-<p>Cons</p>
-<ul>
-<li>Lead routing is very basic - not built for teams</li>
-<li>Fewer integrations than FUB</li>
-<li>Reporting is minimal</li>
-<li>The platform can feel slow at times</li>
-</ul>
-</div>
-</div>
-
-<p><strong>What it does better than FUB:</strong> Price and video messaging. You can get a functional CRM with video capabilities for a fraction of what FUB charges.</p>
-
-<p><strong>What FUB does better:</strong> Lead routing, team management, integrations, speed, and reporting. FUB is a more complete platform for anyone managing a team.</p>
-
-<p><strong>Best for:</strong> Solo agents on a budget who want a functional CRM with video messaging capabilities. If you are spending $25-83/month on your CRM, that frees up budget for other tools in your marketing stack.</p>
-
-<h3>9. HubSpot CRM - Best Free Option (Non-Real Estate Specific)</h3>
+<h3>8. HubSpot CRM - Best Free Option (Non-Real Estate Specific)</h3>
 
 <p><strong>Price:</strong> Free tier available; paid plans from $20-800+/month</p>
 
@@ -413,6 +390,10 @@ export const article: BlogPost = {
 <p><strong>What FUB does better:</strong> Everything real estate specific. Lead routing, MLS connections, real estate action plan templates, integration with Zillow/Realtor.com/Facebook lead ads - FUB is purpose-built for this industry.</p>
 
 <p><strong>Best for:</strong> Tech-savvy agents who want a free or low-cost CRM and are comfortable building their own workflows. Also works well for agents who run non-real-estate businesses alongside their real estate practice.</p>
+
+<h3>What Happened to LionDesk?</h3>
+
+<p>LionDesk used to be the usual budget pick, and older lists still recommend it. Its owner, Lone Wolf Technologies, <a href="https://www.inman.com/2025/05/16/lone-wolf-technologies-to-wind-down-popular-liondesk-crm/" target="_blank" rel="noopener noreferrer">announced in May 2025 that it was winding the product down</a>, with service through September 2025. We removed it from this list. If you came from LionDesk, compare Wise Agent and HubSpot's free tier first.</p>
 
 <h2>Follow Up Boss vs Lofty vs Sierra Interactive - The Head-to-Head</h2>
 
@@ -497,7 +478,7 @@ export const article: BlogPost = {
 
 <p><strong>Choose Sierra if</strong> you want a tightly integrated website and CRM without the all-in-one complexity of Lofty. Sierra hits a middle ground between FUB's standalone approach and Lofty's everything-included approach.</p>
 
-<p>Notice the last two rows in that table. None of these three - and none of the nine alternatives listed above - offer listing marketing or dedicated property websites. That brings us to the biggest gap in the entire real estate CRM category.</p>
+<p>Notice the last two rows in that table. None of these three - and none of the eight alternatives listed above - offer listing marketing or dedicated property websites. That brings us to the biggest gap in the entire real estate CRM category.</p>
 
 <h2>The Biggest Gap in Every Real Estate CRM - Listing Marketing</h2>
 
@@ -505,7 +486,7 @@ export const article: BlogPost = {
 
 <p>Think about the lifecycle of a listing lead. A buyer sees your listing somewhere - on Zillow, on social media, on a flyer at an open house. They want to know more. Where do they go? To Zillow, where three other agents are advertised on your listing? To Realtor.com, where the lead gets sold to whoever pays the most? To a generic page on your brokerage website surrounded by competing listings?</p>
 
-<p>None of those scenarios work in your favor. And none of the CRMs on this list solve this problem. Not Follow Up Boss. Not Lofty. Not Sierra. Not kvCORE. None of them.</p>
+<p>None of those scenarios work in your favor. And none of the CRMs on this list solve this problem. Not Follow Up Boss. Not Lofty. Not Sierra. Not BoldTrail. None of them.</p>
 
 <p>What is missing is a layer between your listing and your CRM. A layer that does these things:</p>
 
@@ -530,7 +511,7 @@ export const article: BlogPost = {
 
 <h3>Layer 1: CRM for Lead Management</h3>
 
-<p>Pick a CRM based on your team size and budget. If you are a solo agent on a budget, Wise Agent at $49/month or LionDesk at $25/month gets the job done. If you run a team of 5-15, Follow Up Boss or Lofty are strong choices. For large teams, kvCORE or CINC offer enterprise-level features. The CRM handles contact management, lead routing, drip campaigns, and pipeline tracking.</p>
+<p>Pick a CRM based on your team size and budget. If you are a solo agent on a budget, Wise Agent at $49/month or HubSpot's free tier gets the job done. If you run a team of 5-15, Follow Up Boss or Lofty are strong choices. For large teams, BoldTrail or CINC offer enterprise-level features. The CRM handles contact management, lead routing, drip campaigns, and pipeline tracking.</p>
 
 <h3>Layer 2: ListingFlare for Listing-Specific Lead Capture</h3>
 
@@ -553,11 +534,11 @@ export const article: BlogPost = {
 
 <h2>Which Alternative Is Right for Your Team?</h2>
 
-<p>After evaluating all nine alternatives, here is a quick guide based on team size and priorities.</p>
+<p>After evaluating all eight alternatives, here is a quick guide based on team size and priorities.</p>
 
 <h3>Solo Agents on a Budget</h3>
 
-<p>Go with <strong>Wise Agent ($49/month)</strong> or <strong>LionDesk ($25/month)</strong>. Both are affordable, easy to set up, and handle the basics without overwhelming you. Wise Agent is better if you want transaction management built in. LionDesk is better if you want video messaging. Pair either one with <a href="/signup">ListingFlare</a> for listing-specific lead capture and you have a complete stack for under $200/month total.</p>
+<p>Go with <strong>Wise Agent ($49/month)</strong> or <strong>HubSpot (free tier)</strong>. Wise Agent is better if you want real estate workflows and transaction management built in. HubSpot costs less to start, but you set up the real estate parts yourself. Pair either one with <a href="/signup">ListingFlare</a> for listing-specific lead capture and you have a complete stack for under $200/month total.</p>
 
 <h3>Solo Agents Wanting AI</h3>
 
@@ -569,11 +550,11 @@ export const article: BlogPost = {
 
 <h3>Mid-Size Teams (5-15 Agents)</h3>
 
-<p><strong>Lofty</strong>, <strong>Sierra Interactive</strong>, or <strong>kvCORE</strong> depending on your priorities. Lofty for all-in-one with AI. Sierra for the best website-CRM integration. kvCORE for the broadest feature set. At this team size, you need strong lead routing, reporting, and the ability to customize workflows for different agent roles.</p>
+<p><strong>Lofty</strong>, <strong>Sierra Interactive</strong>, or <strong>BoldTrail</strong> depending on your priorities. Lofty for all-in-one with AI. Sierra for the best website-CRM integration. BoldTrail for the broadest feature set. At this team size, you need strong lead routing, reporting, and the ability to customize workflows for different agent roles.</p>
 
 <h3>Large Teams (15+ Agents)</h3>
 
-<p><strong>kvCORE</strong> or <strong>CINC</strong> are the most common choices at scale. kvCORE offers the broadest platform for brokerages. CINC adds built-in lead generation which can be valuable if you are feeding leads to a large team. Both require dedicated admin time to manage effectively.</p>
+<p><strong>BoldTrail</strong> or <strong>CINC</strong> are the most common choices at scale. BoldTrail offers the broadest platform for brokerages. CINC adds built-in lead generation which can be valuable if you are feeding leads to a large team. Both require dedicated admin time to manage effectively.</p>
 
 <h3>Any Team Size - For Listing Marketing</h3>
 
@@ -594,10 +575,10 @@ export const article: BlogPost = {
 <h2>Frequently Asked Questions</h2>
 
 <h3>Is Follow Up Boss worth the price in 2027?</h3>
-<p>For teams that rely on lead routing and integrations with multiple lead sources, FUB delivers strong value. The $69/user/month starting price is justified if you are actively using the action plans, smart lists, and lead distribution features. For solo agents who only need basic contact management and follow-up, cheaper alternatives like Wise Agent or LionDesk offer enough CRM functionality at a fraction of the cost.</p>
+<p>For teams that rely on lead routing and integrations with multiple lead sources, FUB delivers strong value. The $69/user/month starting price is justified if you are actively using the action plans, smart lists, and lead distribution features. For solo agents who only need basic contact management and follow-up, cheaper alternatives like Wise Agent offer enough CRM functionality at a lower cost.</p>
 
 <h3>What is the cheapest Follow Up Boss alternative?</h3>
-<p>HubSpot CRM offers a free tier with basic contact management and deal tracking. For a real estate-specific option, LionDesk starts at $25/month and Wise Agent starts at $49/month. Both include drip campaigns, contact management, and the core features most solo agents need without the premium price tag of FUB.</p>
+<p>HubSpot CRM offers a free tier with basic contact management and deal tracking. For a real estate-specific option, Wise Agent starts at $49/month and includes drip campaigns, contact management and the core features most solo agents need. LionDesk, once the cheapest option, was shut down in 2025.</p>
 
 <h3>Can I switch from Follow Up Boss to another CRM without losing my data?</h3>
 <p>Yes. Follow Up Boss lets you export your contacts, notes, and deal data as CSV files. Most CRMs on this list support CSV imports. The key is to export everything before you cancel your FUB subscription - contacts, tags, notes, and any action plan data you want to preserve. Plan for a transition period where you run both platforms simultaneously to make sure nothing falls through the cracks.</p>

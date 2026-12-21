@@ -20,7 +20,7 @@ export const ACCENT_COLORS = [
 ]
 
 // Templates that are printed and filled in by hand have no fillable version.
-export const PRINT_ONLY = new Set(["open-house-sign-in-sheet-template", "open-house-checklist-template", "pre-listing-checklist-template"])
+export const PRINT_ONLY = new Set(["open-house-sign-in-sheet-template", "open-house-sign-in-sheet-simple", "open-house-sign-in-sheet-detailed", "open-house-sign-in-cards", "open-house-checklist-template", "pre-listing-checklist-template"])
 
 const DEFAULT_THEME = { band: [15, 23, 42], accent: [184, 150, 90], label: [190, 175, 140], title: [255, 255, 255], subtitle: [200, 205, 215], heading: [30, 30, 40] }
 

@@ -6,7 +6,7 @@ export const article: BlogPost = {
   description:
     "Compare the best lead generation tools for real estate agents in 2027. From single-property websites to CRMs, find the right tools to fill your pipeline.",
   date: "2026-03-12",
-  updated: "2026-11-12",
+  updated: "2026-12-21",
   author: "ListingFlare Team",
   category: "Lead Generation",
   keywords: [
@@ -71,18 +71,20 @@ export const article: BlogPost = {
 <p><strong>Pros:</strong> Excellent integrations, intuitive interface, strong mobile app, responsive support team.</p>
 <p><strong>Cons:</strong> Gets expensive quickly for teams (per-user pricing adds up), limited built-in marketing features compared to all-in-one platforms.</p>
 
-<h3>LionDesk</h3>
+<h3>Wise Agent</h3>
 
-<p>LionDesk positions itself as an affordable CRM with built-in communication tools. It includes video email and video texting, which can help your messages stand out in crowded inboxes. The power dialer is a nice touch for agents who still do heavy phone prospecting.</p>
+<p>Wise Agent is a lower-cost real estate CRM for solo agents and small teams. It covers contact management, drip campaigns and transaction management.</p>
 
-<p><strong>Pricing:</strong> Starting at $25/month (CRM plan).</p>
+<p><strong>Pricing:</strong> Starting at $49/month. Confirm the current price before you sign up.</p>
 
-<p><strong>Pros:</strong> Budget-friendly, video messaging is a genuine differentiator, decent drip campaign builder.</p>
-<p><strong>Cons:</strong> The interface feels dated compared to Follow Up Boss, integrations are more limited, and some users report occasional sync issues with third-party lead sources.</p>
+<p><strong>Pros:</strong> Built for real estate, and simpler than the enterprise platforms.</p>
+<p><strong>Cons:</strong> Less suited to large teams that need advanced lead routing.</p>
 
-<h3>kvCORE</h3>
+<p>LionDesk, which older lists recommend at this price level, was shut down in 2025.</p>
 
-<p>kvCORE is an all-in-one platform that bundles a CRM, IDX website, lead generation tools, and marketing automation. It is popular with brokerages and large teams because of its comprehensive feature set. The behavioral automation, triggering actions based on what a lead does on your site, is genuinely powerful.</p>
+<h3>BoldTrail (formerly kvCORE)</h3>
+
+<p>BoldTrail, called kvCORE until 2024, is an all-in-one platform that bundles a CRM, IDX website, lead generation tools, and marketing automation. It is popular with brokerages and large teams because of its comprehensive feature set. The behavioral automation, triggering actions based on what a lead does on your site, is genuinely powerful.</p>
 
 <p><strong>Pricing:</strong> Typically $500+/month, often sold at the brokerage level. Individual agent pricing varies.</p>
 
@@ -211,7 +213,7 @@ export const article: BlogPost = {
 
 <p>With so many options, it is tempting to sign up for everything. Resist that urge. Here is a practical framework for building your lead generation tech stack.</p>
 
-<p><strong>Start with your budget.</strong> If you are spending under $200/month on marketing tools, focus on the essentials: a CRM (LionDesk or Follow Up Boss), one lead source, and a free-tier email platform. If you have $500+/month, you can layer on a single-property website builder and social media tools.</p>
+<p><strong>Start with your budget.</strong> If you are spending under $200/month on marketing tools, focus on the essentials: a CRM (Wise Agent or Follow Up Boss), one lead source, and a free-tier email platform. If you have $500+/month, you can layer on a single-property website builder and social media tools.</p>
 
 <p><strong>Prioritize integration.</strong> Your CRM should connect to your lead sources, your email platform, and your property marketing tools. Leads that require manual entry between systems will slip through the cracks. Before committing to any tool, check that it integrates with what you already use.</p>
 

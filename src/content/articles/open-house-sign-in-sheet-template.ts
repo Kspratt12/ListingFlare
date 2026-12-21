@@ -3,11 +3,11 @@ import { downloadBox } from "@/content/templates";
 
 export const article: BlogPost = {
   slug: "open-house-sign-in-sheet-template",
-  title: "Open House Sign-In Sheet Template (Free Printable PDF)",
+  title: "Open House Sign-In Sheet: 4 Free Printable Templates (PDF)",
   description:
-    "A free open house sign-in sheet as a printable PDF, Word file or Excel / Google Sheets spreadsheet, plus what to put on it and how to word consent.",
+    "Four free open house sign-in sheets to print: simple, detailed, private cards, and one for Excel or Google Sheets. PDF and Word, no sign-up.",
   date: "2026-10-25",
-  updated: "2026-11-13",
+  updated: "2026-12-21",
   author: "ListingFlare Team",
   category: "Open Houses",
   keywords: [
@@ -23,13 +23,45 @@ export const article: BlogPost = {
   coverImageAlt:
     "Red and white Open House sign in front of a two-story home with a garage",
   content: `
-<p>An open house sign-in sheet is a one-page form at the door where visitors write their name and contact details, so you can follow up after the event. The template below is a printable one-page sheet with a header for the property, a spot for your consent wording, and a table for name, phone, email, whether the visitor has an agent, and notes. Download it as a PDF, a Word file or an Excel / Google Sheets spreadsheet.</p>
+<p>An open house sign-in sheet is a one-page form at the door where visitors write their name and contact details, so you can follow up after the event. There are four free printable versions on this page. Print the PDF as it is, or change the Word file first.</p>
+
+<table>
+<thead><tr><th>Sign-in sheet</th><th>What it asks for</th><th>Pick it when</th></tr></thead>
+<tbody>
+<tr><td><a href="#simple-sign-in-sheet">Simple</a></td><td>Name, phone, email</td><td>You expect a crowd, or want the fastest sign-in</td></tr>
+<tr><td><a href="#detailed-sign-in-sheet">Detailed</a></td><td>Adds agent, how they heard, and when they plan to move</td><td>You want to know who to call first</td></tr>
+<tr><td><a href="#sign-in-cards">Cards</a></td><td>One private card per visitor</td><td>You do not want visitors reading each other's details</td></tr>
+<tr><td><a href="#sign-in-sheet-excel">Your own wording</a></td><td>Name, phone, email, agent, notes</td><td>You want Excel or Google Sheets, or your brokerage's consent line</td></tr>
+</tbody>
+</table>
 
 <p><em>Disclosure: we make ListingFlare, which offers a QR code sign-in as an alternative, mentioned near the end. The sheet works on its own.</em></p>
 
+<h2 id="simple-sign-in-sheet">Simple Open House Sign-In Sheet</h2>
+
+<p>Three columns and tall rows, so handwriting stays readable. It fits 15 visitors on a page.</p>
+
+${downloadBox("open-house-sign-in-sheet-simple")}
+
+<h2 id="detailed-sign-in-sheet">Detailed Sign-In Sheet for Real Estate Agents</h2>
+
+<p>This one adds three answers that help with follow-up: whether the visitor already has an agent, how they found the open house, and when they plan to move. It fits 16 visitors.</p>
+
+${downloadBox("open-house-sign-in-sheet-detailed")}
+
+<h2 id="sign-in-cards">Open House Sign-In Cards</h2>
+
+<p>On a shared sheet, the tenth visitor can read nine phone numbers. Cards fix that. Print the page, cut along the dashed lines and hand one to each visitor with a pen.</p>
+
+${downloadBox("open-house-sign-in-cards")}
+
+<h2 id="sign-in-sheet-excel">Sign-In Sheet for Excel, Google Sheets or Your Own Wording</h2>
+
+<p>Use this version if your brokerage has its own consent line, because it leaves two lines to write one in. In the Word file, delete the example note before you print. The spreadsheet has the same columns.</p>
+
 ${downloadBox("open-house-sign-in-sheet-template")}
 
-<h2>What to Put on a Sign-In Sheet</h2>
+<h2>What to Put on an Open House Sign-In Sheet</h2>
 
 <table>
 <thead><tr><th>Column</th><th>Why it is there</th></tr></thead>
@@ -60,7 +92,7 @@ ${downloadBox("open-house-sign-in-sheet-template")}
 
 <h2>Sign-In Sheet, Sign-Up Sheet, PDF or Word: Which File to Use</h2>
 
-<p>Agents say &ldquo;open house sign-in sheet&rdquo; and &ldquo;open house sign-up sheet&rdquo; for the same page: the form visitors fill in at the door. The files above differ only in format:</p>
+<p>Agents say &ldquo;open house sign-in sheet&rdquo; and &ldquo;open house sign-up sheet&rdquo; for the same page: the form visitors fill in at the door. Each design above comes as a PDF and a Word file, and the last one also comes as a spreadsheet:</p>
 
 <ul>
 <li><strong>PDF:</strong> print it as it is. This is the quickest option.</li>
@@ -78,8 +110,8 @@ ${downloadBox("open-house-sign-in-sheet-template")}
 <li>Print more copies than you expect to need.</li>
 </ol>
 
-<h2>Add Consent Wording</h2>
-<p>Visitors should know what their details will be used for. The template has a spot at the top for a short consent line. An example you can adapt: <em>By signing in, I agree that the host may contact me about this property.</em> Rules on calls, texts and marketing emails vary, and your brokerage may have its own required wording, so check both before you print. This is general guidance, not legal advice. The <a href="https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business" target="_blank" rel="noopener noreferrer">FTC&rsquo;s CAN-SPAM compliance guide for business</a> is a good starting point for marketing emails.</p>
+<h2>Consent Wording for the Sign-In Sheet</h2>
+<p>Visitors should know what their details will be used for. The simple sheet, the detailed sheet and the cards already have a short consent line at the bottom, and the last version has space for your own. An example you can adapt: <em>By signing in, I agree that the host may contact me about this property.</em> Rules on calls, texts and marketing emails vary, and your brokerage may have its own required wording, so check both before you print. This is general guidance, not legal advice. The <a href="https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business" target="_blank" rel="noopener noreferrer">FTC&rsquo;s CAN-SPAM compliance guide for business</a> is a good starting point for marketing emails.</p>
 
 <h2>Tips for the Day</h2>
 <ul>
@@ -107,7 +139,7 @@ ${downloadBox("open-house-sign-in-sheet-template")}
 <p>The property address and date, a short consent line, and columns for name, phone, email, whether the visitor has an agent, and notes.</p>
 
 <h3>Is there a free open house sign-in sheet template?</h3>
-<p>Yes. This page offers a free printable PDF, an editable Word version and an Excel / Google Sheets spreadsheet of the same sheet.</p>
+<p>Yes. This page has four free printable versions: a simple sheet, a detailed guest register, private sign-in cards, and one you can open in Excel or Google Sheets. There is no sign-up.</p>
 
 <h3>Do I need consent wording on a sign-in sheet?</h3>
 <p>It is good practice to tell visitors how you will use their details, and rules on calls, texts and marketing emails vary. Check your brokerage's guidance and the rules where you work.</p>

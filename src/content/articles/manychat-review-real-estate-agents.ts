@@ -7,7 +7,7 @@ export const article: BlogPost = {
   description:
     "ManyChat review for real estate agents: pricing, Instagram DM automation, Messenger chatbots and lead qualification flows to capture social media leads.",
   date: "2026-03-27",
-  updated: "2026-10-23",
+  updated: "2026-12-21",
   author: "ListingFlare Team",
   category: "Lead Generation",
   keywords: [
@@ -394,7 +394,7 @@ export const article: BlogPost = {
 <p>No, ManyChat is an official Meta (Facebook/Instagram) partner. It uses approved APIs and follows all of Meta's policies. As long as you use ManyChat as intended - responding to people who engage with your content first - you are fully compliant. Avoid using it to spam people or send unsolicited messages, and you will have no issues.</p>
 
 <h3>Can I use ManyChat with my real estate CRM?</h3>
-<p>Yes. ManyChat integrates with most real estate CRMs through Zapier, including Follow Up Boss, kvCORE, LionDesk, HubSpot, and Sierra Interactive. You can automatically push new leads with custom fields like budget and timeline directly into your CRM.</p>
+<p>Yes. ManyChat integrates with most real estate CRMs through Zapier, including Follow Up Boss, BoldTrail (formerly kvCORE), HubSpot, and Sierra Interactive. You can automatically push new leads with custom fields like budget and timeline directly into your CRM.</p>
 
 <h3>How is ManyChat different from ListingFlare?</h3>
 <p>ManyChat automates conversations on social media platforms - Instagram DMs, Facebook Messenger, and WhatsApp. ListingFlare provides AI-powered chatbots on your single property websites that engage visitors and capture leads. They complement each other perfectly: ManyChat captures leads where they discover you (social media), and ListingFlare captures leads where they evaluate your listings (your property websites).</p>

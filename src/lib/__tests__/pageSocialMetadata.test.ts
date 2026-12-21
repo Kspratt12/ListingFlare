@@ -52,7 +52,7 @@ const PAGES: { route: string; rel: string; kind: "page" | "layout"; title: strin
   { route: "/listingflare-vs-singlepropertysites", rel: "app/listingflare-vs-singlepropertysites/page.tsx", kind: "page", title: "ListingFlare vs SinglePropertySites.com", ogTitle: "ListingFlare vs SinglePropertySites.com" },
   { route: "/single-property-website-builder", rel: "app/single-property-website-builder/page.tsx", kind: "page", title: "Single Property Website Builder for Agents | ListingFlare", ogTitle: "Single Property Website Builder for Agents | ListingFlare" },
   { route: "/real-estate-lead-capture-software", rel: "app/real-estate-lead-capture-software/page.tsx", kind: "page", title: "Real Estate Lead Capture Software for Agents | ListingFlare", ogTitle: "Real Estate Lead Capture Software for Agents | ListingFlare" },
-  { route: "/real-estate-ai-chatbot", rel: "app/real-estate-ai-chatbot/page.tsx", kind: "page", title: "AI for Real Estate Agents: Listing Chatbot | ListingFlare", ogTitle: "AI for Real Estate Agents: Listing Chatbot | ListingFlare" },
+  { route: "/real-estate-ai-chatbot", rel: "app/real-estate-ai-chatbot/page.tsx", kind: "page", title: "Real Estate AI Chatbot for Listing Agents | ListingFlare", ogTitle: "Real Estate AI Chatbot for Listing Agents | ListingFlare" },
 ];
 
 const rootStatic = () => ({ icon: undefined, apple: undefined, openGraph: [{ url: "/opengraph-image?test", type: "image/png", width: 1200, height: 630, alt: "ListingFlare" }], twitter: undefined, manifest: undefined });

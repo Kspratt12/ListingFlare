@@ -20,6 +20,13 @@ const hrefs = [
   ...[...registry.matchAll(/\bword\("([^"]+)"\)/g)].map((m) => `/downloads/${m[1]}.docx`),
 ]
 const SENTINELS = {
+  "open-house-sign-in-sheet-simple": ["WELCOME! PLEASE SIGN IN", "Property address", "I agree that the host may contact me"],
+  "open-house-sign-in-sheet-detailed": ["OPEN HOUSE GUEST REGISTER", "Heard about us", "I agree that the host may contact me"],
+  "open-house-sign-in-cards": ["OPEN HOUSE SIGN-IN CARDS", "Working with an agent", "I agree that the host may contact me"],
+  "just-listed-flyer-template": ["JUST LISTED", "Highlights", "Before you print"],
+  "for-sale-flyer-template": ["HOME FOR SALE", "Highlights", "Before you print"],
+  "price-improved-flyer-template": ["PRICE IMPROVED", "Before you print"],
+  "just-sold-flyer-template": ["JUST SOLD", "About this sale", "Before you print"],
   "real-estate-listing-presentation-template": ["LISTING PRESENTATION", "About you", "Pricing recommendation", "Marketing plan", "Next steps"],
   "open-house-sign-in-sheet-template": ["OPEN HOUSE SIGN-IN SHEET", "Property address", "Consent wording", "Has agent"],
   "open-house-flyer-template": ["OPEN HOUSE FLYER", "Event and price", "Highlights", "Before you print"],
@@ -59,7 +66,7 @@ for (const href of hrefs) {
     const fills = [...text.matchAll(/([\d.]+ [\d.]+ [\d.]+) rg\n[^\n]* re\nB\n/g)].map((m) => m[1])
     // The open house flyer is laid out as a real flyer (colour bands, photo box, fact tiles), so the
     // light-grey table-header rule for the worksheet-style templates does not apply to it.
-    if (id !== "open-house-flyer-template" && /\/Type\s*\/Page[^s]/.test(text) && (text.match(/ re\nB\n/g) || []).length) {
+    if (!id?.endsWith("flyer-template") && /\/Type\s*\/Page[^s]/.test(text) && (text.match(/ re\nB\n/g) || []).length) {
       ok(fills.length > 0 && fills.every((c) => c === "0.93 0.94 0.96"), href + " table headers are light grey")
     }
     const widgets = (text.match(/\/Subtype\s*\/Widget/g) || []).length

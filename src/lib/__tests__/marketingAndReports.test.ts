@@ -102,7 +102,7 @@ test("flyer gallery: three designs, each with a labelled sample preview and its 
   assert.match(box, /needs a ListingFlare account; the 14-day free trial needs no credit card/);
   assert.ok(!fs.existsSync(path.join(pub, "templates", "open-house-flyer-template-preview.jpg")), "old single preview removed");
   // Templates with a page-1 preview show exactly one lazy image linked to their printable PDF; the rest show none.
-  for (const t of TEMPLATES.filter((x) => x.id !== "open-house-flyer-template")) {
+  for (const t of TEMPLATES.filter((x) => !x.designs)) {
     const b = downloadBox(t.id);
     if (!t.preview) { assert.ok(!/<img/.test(b), t.id); continue; }
     assert.equal(b.match(/<img /g)!.length, 1, t.id);
@@ -111,7 +111,7 @@ test("flyer gallery: three designs, each with a labelled sample preview and its 
     assert.match(b, />Page 1 preview</);
   }
   // Every template has a page-1 preview (the flyer has its three design previews instead).
-  assert.deepEqual(TEMPLATES.filter((t) => !t.preview).map((t) => t.id), ["open-house-flyer-template"]);
+  assert.deepEqual(TEMPLATES.filter((t) => !t.preview).map((t) => t.id), ["real-estate-flyer-templates", "open-house-flyer-template"]);
   // Format badges: one per button, matching the file type.
   const signIn = downloadBox("open-house-sign-in-sheet-template");
   for (const [label, badge] of [["PDF", "PDF"], ["Word", "DOC"], ["Excel / Google Sheets", "XLS"]]) {
@@ -126,11 +126,13 @@ test("flyer gallery: three designs, each with a labelled sample preview and its 
 test("template customizer: every template box has a placeholder, including the flyer gallery", () => {
   for (const t of TEMPLATES) {
     const box = downloadBox(t.id);
+    // The customizer only builds the open house flyer, so the other flyers do not offer it.
+    if (t.customizer === false) { assert.ok(!box.includes("data-template-customizer="), t.id); continue; }
     if (t.id === "open-house-flyer-template") { assert.ok(box.includes('<div data-template-customizer="open-house-flyer-template" data-kind="flyer" style="min-height:48px;"></div>'), t.id); continue; }
     assert.match(box, new RegExp('<div data-template-customizer="' + t.id + '" data-title="[^"]+" data-subtitle="[^"]+" style="min-height:48px;"></div>'), t.id);
   }
   // Standard templates: the customizer panel opens full width below the preview and downloads.
-  for (const t of TEMPLATES.filter((x) => x.id !== "open-house-flyer-template")) {
+  for (const t of TEMPLATES.filter((x) => !x.designs)) {
     const box = downloadBox(t.id);
     assert.ok(box.startsWith("<div data-template-box "), t.id);
     assert.ok(box.includes('<div data-customizer-panel="' + t.id + '"></div>'), t.id);
