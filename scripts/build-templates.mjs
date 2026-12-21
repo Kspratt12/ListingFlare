@@ -29,7 +29,7 @@ const OUT = process.env.OUT_DIR || path.join(path.dirname(fileURLToPath(import.m
 fs.mkdirSync(OUT, { recursive: true })
 
 // Template content and the PDF builder live in src/lib/templatePdf.mjs (shared with the blog customizer).
-const { FOOTER, listingPresentation, openHouseSignIn, openHouseSignInSimple, openHouseSignInDetailed, openHouseSignInCards, openHouseFlyer, buyerQuestionnaire, sellerUpdate, propertyWebsite, openHouseChecklist, marketingPlan, preListing, leadResponseScripts, listingFaqWorksheet, leadFollowUpTracker } = T
+const { FOOTER, listingPresentation, openHouseSignIn, openHouseSignInSimple, openHouseSignInDetailed, openHouseSignInCards, openHouseFlyer, buyerQuestionnaire, sellerUpdate, sellerNetSheet, propertyWebsite, openHouseChecklist, marketingPlan, preListing, leadResponseScripts, listingFaqWorksheet, leadFollowUpTracker } = T
 const buildPdf = (model, opts) => Buffer.from(T.buildTemplatePdf(model, opts))
 
 // ───────────────────────── DOCX ─────────────────────────
@@ -97,9 +97,9 @@ function buildDocx(model) {
         borders: { top: gridBorder, bottom: gridBorder, left: gridBorder, right: gridBorder },
         children: [new Paragraph({ children: [run(c[0], { bold: true, size: 17 })] })],
       })) })
-      const body = Array.from({ length: b.rows }, () => new TableRow({ cantSplit: true, height: { value: b.rowH ? Math.round(b.rowH * 56.7) : 400, rule: "atLeast" }, children: widths.map((w) => new TableCell({
+      const body = Array.from({ length: b.rows }, (_, r) => new TableRow({ cantSplit: true, height: { value: b.rowH ? Math.round(b.rowH * 56.7) : 400, rule: "atLeast" }, children: widths.map((w, ci) => new TableCell({
         width: { size: w, type: WidthType.DXA }, borders: { top: gridBorder, bottom: gridBorder, left: gridBorder, right: gridBorder },
-        children: [new Paragraph({ children: [run(" ", { size: 19 })] })],
+        children: [new Paragraph({ children: [ci === 0 && b.labels?.[r] ? run(b.labels[r], { size: 18, bold: r === b.rows - 1 }) : run(" ", { size: 19 })] })],
       })) }))
       kids.push(new Table({ width: { size: TW, type: WidthType.DXA }, columnWidths: widths, rows: [head, ...body] }))
       kids.push(new Paragraph({ spacing: { after: 60 }, children: [] }))
@@ -207,7 +207,7 @@ async function buildTrackerXlsx() {
 const ONLY = process.env.ONLY || ""
 const write = (name, buf) => { if (ONLY && !name.startsWith(ONLY)) return; fs.writeFileSync(path.join(OUT, name), buf); console.log(name.padEnd(54), (buf.length / 1024).toFixed(1) + " KB") }
 
-for (const model of [listingPresentation, sellerUpdate, propertyWebsite, marketingPlan, leadResponseScripts, listingFaqWorksheet, leadFollowUpTracker]) {
+for (const model of [listingPresentation, sellerUpdate, sellerNetSheet, propertyWebsite, marketingPlan, leadResponseScripts, listingFaqWorksheet, leadFollowUpTracker]) {
   write(`${model.file}.pdf`, buildPdf(model))
   write(`${model.file}-fillable.pdf`, buildPdf(model, { fillable: true }))
   write(`${model.file}.docx`, await buildDocx(model))

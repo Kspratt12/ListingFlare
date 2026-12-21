@@ -20,6 +20,7 @@ const hrefs = [
   ...[...registry.matchAll(/\bword\("([^"]+)"\)/g)].map((m) => `/downloads/${m[1]}.docx`),
 ]
 const SENTINELS = {
+  "seller-net-sheet-template": ["SELLER NET SHEET", "Sale price", "Mortgage payoff", "Before you share it"],
   "open-house-sign-in-sheet-simple": ["WELCOME! PLEASE SIGN IN", "Property address", "I agree that the host may contact me"],
   "open-house-sign-in-sheet-detailed": ["OPEN HOUSE GUEST REGISTER", "Heard about us", "I agree that the host may contact me"],
   "open-house-sign-in-cards": ["OPEN HOUSE SIGN-IN CARDS", "Working with an agent", "I agree that the host may contact me"],

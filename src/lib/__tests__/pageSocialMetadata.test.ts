@@ -46,6 +46,7 @@ const PAGES: { route: string; rel: string; kind: "page" | "layout"; title: strin
   { route: "/demo", rel: "app/demo/layout.tsx", kind: "layout", title: "Live Real Estate Software Demo | ListingFlare", ogTitle: "Live Real Estate Software Demo | ListingFlare" },
   { route: "/pricing", rel: "app/pricing/page.tsx", kind: "page", title: "Pricing: $150/Month, Unlimited Listing Sites | ListingFlare", ogTitle: "Pricing: $150/Month, Unlimited Listing Sites | ListingFlare" },
   { route: "/free-real-estate-templates", rel: "app/free-real-estate-templates/page.tsx", kind: "page", title: "Free Real Estate Agent Templates (PDF, Word) | ListingFlare", ogTitle: "Free Real Estate Agent Templates (PDF, Word) | ListingFlare" },
+  { route: "/seller-net-sheet-calculator", rel: "app/seller-net-sheet-calculator/page.tsx", kind: "page", title: "Seller Net Sheet Calculator (Free, Printable) | ListingFlare", ogTitle: "Seller Net Sheet Calculator (Free, Printable) | ListingFlare" },
   { route: "/privacy", rel: "app/privacy/page.tsx", kind: "page", title: "Privacy Policy | ListingFlare", ogTitle: "Privacy Policy | ListingFlare" },
   { route: "/terms", rel: "app/terms/page.tsx", kind: "page", title: "Terms of Service | ListingFlare", ogTitle: "Terms of Service | ListingFlare" },
   { route: "/listingflare-vs-rela", rel: "app/listingflare-vs-rela/page.tsx", kind: "page", title: "ListingFlare vs Rela: Feature Comparison", ogTitle: "ListingFlare vs Rela: Feature Comparison" },
